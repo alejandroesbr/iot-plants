@@ -1,0 +1,92 @@
+# metadata.yaml — Agronomía Cuantitativa (libro-agronomia)
+#
+# Compilación del libro completo con Pandoc, desde libro-agronomia/:
+#
+#   pandoc --metadata-file=metadata.yaml \
+#          --top-level-division=chapter \
+#          --pdf-engine=xelatex \
+#          -o agronomia-cuantitativa.pdf \
+#          capitulos/cap-01.md capitulos/cap-02.md capitulos/cap-03.md \
+#          capitulos/cap-04.md capitulos/cap-05.md capitulos/cap-06.md \
+#          capitulos/cap-07.md capitulos/cap-08.md capitulos/cap-09.md \
+#          capitulos/cap-10.md capitulos/cap-11.md capitulos/cap-12.md \
+#          capitulos/cap-13.md capitulos/cap-14.md capitulos/cap-15.md \
+#          glosario.md apendice-erratas.md
+#
+# Para HTML: sustituir las dos últimas opciones por
+#   --standalone --mathjax --toc -o agronomia-cuantitativa.html
+#
+# Notas de configuración:
+# - Cada archivo empieza con un único encabezado de nivel 1 («# Capítulo N — …»),
+#   que con --top-level-division=chapter se convierte en capítulo.
+# - La numeración de secciones (14.2.3) y de ecuaciones (\tag{14.5}) ya está escrita
+#   en los propios capítulos y la usan las referencias cruzadas del texto. Por eso
+#   numbersections es false: activarla duplicaría los números.
+# - Las ecuaciones usan \tag, \text, \operatorname y \left/\right (amsmath), que la
+#   plantilla LaTeX de Pandoc carga por defecto y MathJax admite en HTML.
+# - Los decimales en fórmulas van como {,} y en texto con coma; no hace falta
+#   configuración adicional del idioma para ellos.
+# - El archivo 00-indice-maestro.md es un documento de trabajo y no se compila.
+
+title: "Agronomía Cuantitativa"
+subtitle: "Ingeniería del Agua, Física de Suelos y Calibración de Sensado en Campo y Contenedores"
+author:
+  - "[Autor por definir]"
+date: "2026"
+lang: es
+description: >-
+  Manual técnico de demanda hídrica según FAO-56 Rev. 1 (2025), física del medio
+  poroso, calibración de sensores de humedad, hidráulica de contenedores y
+  requisitos metrológicos para automatizar el riego.
+keywords:
+  - FAO-56
+  - evapotranspiración
+  - van Genuchten
+  - calibración de sensores
+  - incertidumbre de medida
+  - riego en contenedor
+
+# Estructura
+documentclass: book
+classoption:
+  - oneside
+  - openany
+toc: true
+toc-depth: 2
+toc-title: "Índice"
+numbersections: false
+secnumdepth: 0
+
+# Tipografía y página (fuentes DejaVu, disponibles en el sistema de trabajo)
+fontsize: 11pt
+mainfont: "DejaVu Serif"
+sansfont: "DejaVu Sans"
+monofont: "DejaVu Sans Mono"
+monofontoptions:
+  - Scale=0.85
+linestretch: 1.15
+geometry:
+  - a4paper
+  - top=25mm
+  - bottom=25mm
+  - inner=28mm
+  - outer=22mm
+indent: true
+
+# Enlaces y código
+colorlinks: true
+linkcolor: "blue"
+urlcolor: "blue"
+toccolor: "black"
+highlight-style: tango
+
+header-includes:
+  - |
+    ```{=latex}
+    \usepackage{amsmath}
+    \usepackage{booktabs}
+    \usepackage{longtable}
+    \addto\captionsspanish{\renewcommand{\tablename}{Tabla}}
+    \allowdisplaybreaks
+    \setlength{\emergencystretch}{3em}
+    ```

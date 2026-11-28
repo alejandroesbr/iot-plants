@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash(python3 *)",
+      "Bash(pdftotext *)",
+      "Bash(ls *)",
+      "Bash(curl *)",
+      "mcp__plugin_exa_exa__*",
+      "mcp__plugin_firecrawl_firecrawl__*",
+      "Bash(file *)"
+    ]
+  }
+}

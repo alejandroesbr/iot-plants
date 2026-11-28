@@ -1,0 +1,913 @@
+# Capture of Sprinkler Irrigation Water by Container-grown Ornamental Plants in: HortScience Volume 50 Issue 3 (2015)
+URL: https://journals.ashs.org/hortsci/view/journals/hortsci/50/3/article-p442.xml
+Published: 2015-03-01
+
+Jump to Content
+
+This site uses cookies, tags, and tracking settings to store information that help give you the very best browsing experience. Dismiss this warning
+
+HortScience
+
+Issue Date: 01 Mar 2015 Online ISSN: 2327-9834
+
+Search
+
+Issue Journal
+
+Advertisement
+
+Advertisement
+
+###### Article Sections
+
+- Conclusions
+- Results and Discussion
+- Materials and Methods
+
+###### Article Figures
+
+Export Figures
+
+View in gallery
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+View in gallery
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+- Close
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+###### Related Content
+
+- Next Article
+- Previous Article
+
+## Capture of Sprinkler Irrigation Water by Container-grown Ornamental Plants
+
+Authors:
+
+Jeff B. Million
+
+Jeff B. Million Department of Environmental Horticulture, University of Florida, IFAS, 1545 Fifield Hall, Gainesville, FL 32611-0670Search for other papers by Jeff B. Million in This Site Google Scholar
+
+and
+
+Thomas H. Yeager
+
+Thomas H. Yeager Department of Environmental Horticulture, University of Florida, IFAS, 1545 Fifield Hall, Gainesville, FL 32611-0670Search for other papers by Thomas H. Yeager in This Site Google Scholar
+
+Click on author name to view affiliation information
+
+Article Category: Research Article Online Publication Date: Mar 2015
+
+Page(s): 442–446 Volume/Issue: Volume 50: Issue 3
+
+DOI: https://doi.org/10.21273/HORTSCI.50.3.442
+
+Free access
+
+Download PDF
+
+Cite this Article Get Citation Alerts Get eTOC Alerts Get Permissions
+
+## Abstract
+
+The capacity for container-grown plants to capture sprinkler irrigation water plays a critical role in adjusting irrigation rates to deliver required amounts of water to the container substrate. The capture factor (CF) used to describe this capacity was defined as the amount of water captured with a plant relative to the amount captured without a plant. A wind-sheltered, irrigation test area was established to measure CF as affected by plant species, plant size, container size, container spacing, and sprinkler type. CF values for 11 marketable-sized, commonly grown plant species ranged from 1 to 4 with highest values exhibited by plant species with an upright, spreading growth habit. CF values increased as plant size increased. Close container spacings (less than one container diameter between adjacent containers) reduced CF when the allotted area outside the container limited the potential amount of water that could be captured. Compared with impact sprinklers, wobbler sprinklers increased irrigation capture 7% for Ligustrum japonicum grown in 27-cm-diameter containers but not in 16-cm-diameter containers. Results showed that CF is a dynamic parameter that depends on canopy size, container size, container spacing, and sprinkler type. A working knowledge of CF is crucial for determining irrigation requirements to maximize sprinkler irrigation efficiency in container nurseries.
+
+Keywords: canopy; interception; nursery; overhead; spacing; species; wobbler
+
+The container nursery industry is facing severe restrictions on water use (Beeson et al., 2004). Container substrate water deficits can be measured directly by weighing (Beeson, 2011; Million et al., 2010; Owen et al., 2007), indirectly with sensors (Bergeron et al., 2004; Murray et al., 2004), or simulated with models and local weather data (Beeson, 2010; Million et al., 2011). Evapotranspiration (ET)-based irrigation scheduling, designed to apply water in proportion to plant demand, is being recommended as a best management practice for conserving water [Florida Department of Agriculture and Consumer Services (FDACS), 2014]. Although research has investigated ET from containers during production (Beeson, 2010; Schuch and Burger, 1997), comparatively little research has evaluated the ability of containerized plants to capture sprinkler irrigation water. Irrigation capture is important because containers occupy only a fraction of the production area even when closely spaced and there is potential for plant canopies to influence the proportion of sprinkler irrigation water that is captured relative to that which falls unintercepted between containers.
+
+We use the term CF to describe sprinkler irrigation capture:
+
+View Expanded
+
+where Vp = volume of sprinkler irrigation water captured by the container with a plant, and Vo= volume of sprinkler irrigation water that would be captured by the same container without a plant. CF greater than 1 indicates the plant canopy is capturing water that would otherwise fall between containers. CF less than 1 indicates the plant canopy is directing water outside the container that would otherwise fall into the container. Finally, CF = 1 indicates the plant canopy has no measurable effect on irrigation capture. Although the volume of water is measured during CF testing, equivalent depth of water (cm) can be calculated by dividing the volume of water (cm3) by the top area of the container (cm2).
+
+Few studies were found that investigated the capture of sprinkler irrigation by container-grown plants. Beeson and Knox (1991) reported CF less than 1 for two Rhododendron species and Pittosporum tobira indicating that these three species directed water away from the container. CF was inversely proportional to plant leaf area and decreased at close container spacings. Beeson and Yeager (2003) measured irrigation capture by marketable-sized Viburnum odoratissimum, Ligustrum japonicum, and Rhododendron spp. in 23-cm-diameter containers spaced from 0 to 51 cm between containers in a square pattern. For plants spaced in this range, CF increased linearly from 0.5 to 1.2 for Viburnum odoratissimum and from 0.6 to 1.0 for Ligustrum japonicum. At the widest space, CF measurements for Viburnum odoratissimum ranged from 0.5 to 1.8 indicating considerable variation between plants. The CF for Rhododendron spp. was not greatly affected by container spacing with values ranging from 0.6 to 0.7. Although a wide range of plant sizes was not evaluated, CF was positively correlated with total plant leaf area and plant size.
+
+Plant characteristics may affect irrigation capture. Bilderback et al. (2011) observed that plant architecture influences irrigation capture. Cotoneaster dammeri with an umbrella-shaped canopy exhibited CF = 1, whereas Gardenia jasminoides and Vitex trifolia, both with upright spreading architecture, exhibited CF = 2.5. Viburnum odoratissimum, a woody ornamental with an upright spreading habit, grown in 16-cm-diameter containers had CF measured every 3 weeks during production (Million et al., 2010). CF was equal to 1 until plant size index (average of plant height and plant width) exceeded container diameter at which time CF increased from 1 to 2.4 as plant size index increased from 16 to 20 cm to 40 to 50 cm.
+
+The sprinkler irrigation system may also affect CF. Wobbler sprinkler heads resulted in better capture than impact sprinklers when close-spaced (51% vs. 44%) but not when separated (Beeson and Knox, 1991). Yeager and Beeson (1996) found that increasing the sprinkler nozzle height from 1.2 m to 3.6 m increased CF of trade #3 Rhododendron spp. ‘Formosa’ from 1.6 to 1.9; nozzle placements greater than 3.6 m did not increase CF.
+
+The objectives of our experiments were to: 1) compare the irrigation capturing ability of some commonly grown ornamental plant species exhibiting a range of growth habits; 2) evaluate the effect that plant size, container diameter, and container spacing have on CF; and 3) compare irrigation capture for wobbler vs. impact sprinklers.
+
+## Materials and Methods
+
+#### Irrigation test site.
+
+A 6.1 m × 6.1-m irrigation area at the University of Florida, Gainesville, was used for CF experiments. Impact sprinkler heads (Maxijet 2045PJ-08 with No. 8 nozzles rated at 11.4 L·min−1; Rainbird Corp., Azusa, AZ) on 1.2-m tall risers fitted with 207-kPa pressure regulators were situated at each of the four corners of the irrigation zone. Spray patterns were adjusted to achieve a Christiansen’s Uniformity Coefficient (Burt et al., 1997) greater than 95% and a delivery rate of 1.4 cm·h−1. A 10 m × 12-m windbreak shelter composed of woven, polypropylene groundcloth attached to a metal frame structure around the perimeter of the irrigation zone provided wind protection during irrigation testing.
+
+#### Expt. 1: Plant species comparison.
+
+Eleven ornamental plant species grown in 16-cm-diameter containers and 27-cm-diameter containers and representing various growth habits were surveyed for their capacity to capture sprinkler irrigation water: Agapanthus africanus (L.) Hoffsgg. (African Lily), Buxus microphylla var. japonica Siebold & Zucc. (Japanese Boxwood), Ilex cornuta Lindl. & Paxt. ‘Burfordii Nana’ (Burford Holly), Ilex vomitoria Aiton ‘Nana’ (Dwarf Yaupon), Jasminum multiflorum (Burm. f.) Andrews (Downy Jasmine), Juniperus chinensis L. ‘Parsonii’ (Parson’s Juniper), Ligustrum japonicum Thunb. (Waxleaf Ligustrum), Podocarpus macrophyllus Thunb. (Podocarpus), Rhaphiolepis indica (L.) Lindl. ex Ker Gawl. (Indian Hawthorn), Rhododendron spp. L. ‘Red Ruffles’ (Red Ruffles Azalea), and Viburnum odoratissimum Ker Gawl. (Sweet Viburnum). The growth habits of the 11 species given in Table 1 are based on classification by the FDACS (2005). Ten marketable- or near marketable-sized plants of each plant species and container size were obtained from several commercial nurseries in Florida. Container manufacturers varied from species to species and in a few instances within the same species and container size group and so are not given here. Because the top area of the container was the only critical container attribute for this study, the average diameter of each container (two perpendicular measurements) was used in CF calculations to account for any differences in container diameter. We measured the height and width of each test plant. Plant height was the distance from the substrate surface to the top of the canopy. Plant width was the average of two perpendicular measurements of the plant canopy, one being the widest. Plant size index was calculated as the average of plant height and plant width.
+
+Table 1.
+
+Influence of plant species on the capture of sprinkler irrigation water at wide spacing arrangement (Expt. 1).z
+
+View Table
+
+Irrigation capture measurements entailed placing each container in a similar-sized pail to collect any leachate during testing. Aluminum foil was used to form a barrier between the container and drainage collection pail to prevent irrigation water from directly entering the drainage collection pail. For each plant species and container size, 10 preweighed container–pail assemblies were placed on 61-cm centers in an equidistant, offset pattern. Containers were irrigated for 30 min applying 0.7 cm of water. After irrigation, each container–pail assembly was weighed and the difference in weight before and after irrigation was used to calculate Vp based on the specific gravity of water (1 g·cm−3). The irrigation capture test was conducted three times for each plant species–container size resulting in a total of 30 measurements per plant species and container size.
+
+The amount of water captured without a plant, Vo, was determined by placing empty pails in the same spacing pattern as plant irrigation capture tests and collecting irrigation water during three 30-min irrigation runs. The following equation was used to calculate Vo:
+
+View Expanded
+
+Measured values for Vo and Vp were used to calculate CF according to Eq. [1].
+
+The experiment was analyzed as a randomized complete block design with 10 blocks (locations in test area), 11 plant species, and three replications (irrigation events) using the PROC GLM procedure of the Statistical Analysis System (SAS® Institute, Cary, NC). We used Tukey’s honest significant difference option for separating CF means at the 5% confidence level.
+
+#### Expt. 2: Plant size and container spacing.
+
+To evaluate the effect of plant size and container spacing on CF, we selected three plant species from Expt. 1 that exhibited different growth habits and water-capturing abilities: Juniperus chinensis ‘Parsonii’, Rhapheolepis indica, and Ligustrum japonicum. Three general plant size groups (small, medium, large) of each of the three plant species and two container sizes (16 cm and 27 cm diameter) were obtained from a commercial nursery. Depending on the plant species, plant size, and container size, CF was measured at four container spacings ranging from canopies close together (0 cm) to canopies far apart (22.9 cm) (Table 2). CF was measured using the same methods described in Expt. 1 except that only seven test plants were used. Plant height and width were determined for each test plant. Twelve border plants were placed around the seven test plants in the same spacing arrangement as the test plants to maintain the same canopy interaction effects for all test plants (Fig. 1). The effect of spacing was evaluated with analysis of variance (ANOVA) conducted separately for each species, container size, and plant size group. For each plant species and container size, linear regression was used to relate plant height, plant width, and plant size index to CF measured at the widest spacing.
+
+Table 2.
+
+Effect of container spacing on the capture of sprinkler irrigation by three plant size groups for each of three plant species grown in 16-cm-diameter containers (Expt. 2).z
+
+View Table
+
+View Full Size
+
+Fig. 1.
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+Citation: HortScience horts 50, 3; 10.21273/HORTSCI.50.3.442
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+#### Expt. 3: Sprinkler head type—wobbler versus impact.
+
+Wobbler sprinklers were compared with impact sprinklers for their effect on irrigation water capture using L. japonicum in 16-cm- and 27-cm-diameter containers. The impact sprinklers used were the same as those used in Expts. 1 and 2. Wobbler sprinklers (#8 Mini Wobbler; Senninger Irrigation Inc., Clermont, FL) were installed on the same risers as the impact sprinklers used in Expts. 1 and 2, but the 207-kPa pressure regulators were replaced with 139-kPa pressure regulators per the manufacturer’s recommendation. Irrigation uniformity and application rate were measured for both sprinkler types by collecting irrigation water in 20 16-cm diameter pails placed in a 4.6 m × 4.6-m area within the irrigation wind shelter. Irrigation run time for irrigation uniformity tests was 45 min and tests were repeated four times for each sprinkler type. The irrigation application rate was 1.27 cm·h−1 for impact sprinklers and 1.55 cm·h−1 for wobbler sprinklers. Christiansen’s Coefficients of Uniformity were greater than 96% for both sprinkler types.
+
+For CF testing, seven marketable-sized plants in 16-cm- or 27-cm-diameter containers were placed in an offset pattern with one container diameter spacing between rims of adjacent containers. Twelve border plants were placed around the seven test plants in the same spacing arrangement as the test plants. The irrigation run time for CF testing was 30 min for impact sprinklers and 35 min for wobblers. CF was measured for each of the seven test plants as described in Expt. 1 and there were three irrigation test applications for each sprinkler type and container size. Plant height and width for all test plants was measured as described in Expt. 1.
+
+The experiment was analyzed as a randomized complete block design with two treatments (sprinkler type), seven blocks (plants), and three replications (irrigations). An ANOVA was carried out independently for each container size. Mean separation was by Tukey’s honest significant difference when treatment effects were significant at the 5% confidence level.
+
+## Results and Discussion
+
+#### Expt. 1: Plant species comparison.
+
+Plant species exhibited a wide range of water-capturing abilities (Table 1). CF values for marketable-sized plants ranged from 1.2 to 4.2 depending on container size and plant species. Lowest CF values were observed for the groundcover Agapanthus africanus, which exhibited a “weeping” canopy shape. The downward arcing of the leave blades outside the container perimeter likely resulted in the relatively low CF values compared with the other species tested. The globose-shaped azalea (Rhododendron spp. ‘Red Ruffle’) exhibited moderately low CFs (1.5 and 1.8 for 16-cm and 27-cm container, respectively). Three small-leaved species, Buxus microphylla var. japonica, Ilex cornuta, and Ilex vomitoria, exhibited moderate CF values ranging from 1.7 to 2.9. The spreading vine Jasmine multiflorum and the broad-spreading Juniperus chinensis ‘Parsonii’ also exhibited moderate CF values. For J. multiflorum, branches tended to droop outside the container perimeter so that although plants were tall and wide, channeling of water into the container was moderate. For J. chinensis, low plant height from its broad-spreading habit appeared to limit the ability of the canopy to channel water into containers.
+
+Highest CF values (2.3 to 4.2) were observed for several woody shrubs with an upright-spreading growth habit: Ligustrum japonicum, Podocarpus macrophyllus, and Viburnum odoratissimum. A fourth species, Rhaphiolepis indica, also exhibited high CF (2.5 and 3.9). Although R. indica’s habit is spreading, branches within the canopy were upright resulting in high CF despite relatively low height-to-width ratio.
+
+Beeson and Yeager (2003) observed much lower CF values than observed in our study. Average CF values measured at wide spacings did not exceed 1 for either L. japonicum or V. odoratissimum. The diaper they placed on the substrate surface to collect captured water may not have effectively captured water channeling down the stem. We noticed that these two high water-capturing species channel water down the main stem in a relatively heavy flow. Perhaps the stem flow bypassed the diaper causing the ineffective capture. Evidence for this is the low CF values (̴0.5) observed at the 0 spacing where containers in a square arrangement occupied 79% of the production area leaving relatively little area outside the container to receive unintercepted irrigation water.
+
+Based on results, we found plants classified as groundcover or globose to exhibit the lowest CF values, semibroad spreading, broad spreading, and spreading vine habits to exhibit moderate CF values, and upright spreading habits to have moderate to high CFs. In general, large-leafed species and species with greater height-to-width ratios tended to have higher CFs than plant species with smaller leaves and more spreading growth.
+
+#### Expt. 2: Plant size and container spacing.
+
+CF increased as plant size of each plant species increased (Tables 2 and 3). We found that plant size index was more highly correlated with CF than height and width alone. A linear relationship between plant size index and CF measured at the widest spacing (typically the highest measured CF) was significant for each of the three species and for each of the two container sizes (Fig. 2). Although the linear equations can be used to estimate CF based on plant size index, they can also be used to estimate the minimal plant size index where irrigation capture is enhanced (i.e., CF greater than 1.0). This minimal plant size index was 22, 18, and 14 cm for J. chinensis, R. indica, and L. japonicum, respectively, in 16-cm containers and 24, 29, and 26 cm, respectively, in 27-cm containers. These results indicate that the three species exhibited enhanced irrigation water capture when plant size was approximately equal to the container diameter.
+
+Table 3.
+
+Effect of container spacing on the capture of sprinkler irrigation by three plant size groups for each of three plant species grown in 27-cm-diameter containers (Expt. 2).z
+
+View Table
+
+View Full Size
+
+Fig. 2.
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+Citation: HortScience horts 50, 3; 10.21273/HORTSCI.50.3.442
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+Container spacing is another factor that affected CF (Tables 2 and 3). Container spacing imposes a physical limitation on potential water capture because each plant, on average, can only capture water within the area allotted the container. If we define the area ratio (AR) as the area allotted each container divided by the top area of the container, then the theoretical maximum CF (CFmax) is limited to AR. Area ratios for the container spacings tested are given as footnotes to Tables 2 and 3.
+
+For a given plant size group, measured CF was limited beyond that indicated by AR alone (Fig. 3). For example, the medium-sized group of L. japonicum in 16-cm containers had a CF = 2.2 at AR = 2.4 and 2.6 at AR = 4.2 (Fig. 3E). The medium-sized group in 27-cm containers had a CF = 2.5 at AR = 2.7 and CF = 2.9 at AR = 3.8 (Fig. 3F). To quantify this reduction in CF beyond that indicated by AR alone, we found that limiting the capture of water to 80% of the water that would fall between containers if no plant was there gave reasonable results for the range of plant sizes evaluated in this experiment. An equation for CFmax based on this premise can be simplified to:
+
+View Expanded
+
+View Full Size
+
+Fig. 3.
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+Citation: HortScience horts 50, 3; 10.21273/HORTSCI.50.3.442
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+CFmax can be used in predictive models to establish a maximum value that is slightly smaller than the theoretical maximum indicated by AR alone. A model using plant size index to estimate CF (Fig. 2) and limiting CF to CFmax [Eq. (3)] gave estimated CF values that agreed well with measured CF values for both container sizes and the three plant size groups tested for each of the three species (Fig. 4). In lieu of directly monitoring CF, similar plant size index functions developed for plant species being grown could be used to estimate CF during production and thus irrigation rates could be adjusted accordingly.
+
+View Full Size
+
+Fig. 4.
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+Citation: HortScience horts 50, 3; 10.21273/HORTSCI.50.3.442
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+#### Expt. 3: Sprinkler type—wobbler versus impact.
+
+Wobbler sprinklers resulted in greater irrigation water capture by L. japonicum in 27-cm containers but not 16-cm containers (Table 4). For 27-cm containers, wobbler sprinklers increased CF 7% compared with impact sprinklers. The ability of wobbler sprinklers to deliver water uniformly at a lower pressure than impact sprinklers may have reduced the force of impact of water on the plant canopy. Reduced force of impact as such may have increased retention of the water and enhanced subsequent channeling down leaves and stems to the container substrate. Based on mixed results from this study and from Beeson and Knox (1991), wobbler sprinklers improved irrigation capture in certain instances but the effect was not found to be great (less than 10% increase) or consistent.
+
+Table 4.
+
+Effect of sprinkler type on irrigation capture by Ligustrum japonicum in 16-cm- and 27-cm-diameter containers (Expt. 3).z
+
+View Table
+
+## Conclusions
+
+Results of the experiments indicate that the CF is a dynamic value that depends on plant species, plant size, container size, container spacing, and nozzle type. Growth habit and canopy characteristics determine to what extent a plant species can affect the capture of sprinkler irrigation water. In general, plant species with upright, spreading canopies (e.g., L. japonicum) exhibited the highest water-capturing abilities. Plant size index was found to be a good indicator for estimating the increase in CF that occurs as plants grow in size during the season. Container size and spacing were shown to affect CF by imposing a physical limitation to the amount of water available for capture. In general, CF was not limited if the spacing between containers was at least one container diameter apart.
+
+CF can play a critical role in adjusting irrigation run times to apply a required amount of water to containers. Grouping plants with similar irrigation requirements within container nurseries is a best management practice (FDACS, 2014). It follows that the plant’s irrigation-capturing ability as indicated by CF should be included in plant grouping considerations.
+
+## Literature Cited
+
+Beeson, R.C. 2010 Modeling actual evapotranspiration of Viburnum odoratissimum during production from rooted cuttings to market size plants in 11.4-L containers HortScience 45 1260 1264
+
+Beeson,R.C.2010Modeling actual evapotranspiration of Viburnum odoratissimum during production from rooted cuttings to market size plants in 11.4-L containersHortScience4512601264)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. 2011 Weighing lysimeters for quantifying water use and studies of controlled water stress for crops grown in low bulk density substrates Agr. Water Mgt. 98 967 976
+
+Beeson,R.C.2011Weighing lysimeters for quantifying water use and studies of controlled water stress for crops grown in low bulk density substratesAgr. Water Mgt.98967976)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C., Arnold, M.A., Bilderback, T.E., Bolusky, B., Chandlef, S., Gramling, H.M., Lea-Cox, J.D., Harris, J.R., Klinger, P.J., Mathers, H.M., Ruter, J.M. & Yeager, T.H. 2004 Strategic vision of container nursery irrigation in the next ten years J. Environ. Hort. 22 113 115
+
+Beeson,R.C.Arnold,M.A.Bilderback,T.E.Bolusky,B.Chandlef,S.Gramling,H.M.Lea-Cox,J.D.Harris,J.R.Klinger,P.J.Mathers,H.M.Ruter,J.M.Yeager,T.H.2004Strategic vision of container nursery irrigation in the next ten yearsJ. Environ. Hort.22113115)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. & Knox, G.W. 1991 Analysis of efficiency of overhead irrigation in container production HortScience 26 848 850
+
+Beeson,R.C.Knox,G.W.1991Analysis of efficiency of overhead irrigation in container productionHortScience26848850)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. & Yeager, T.H. 2003 Plant canopy affects sprinkler irrigation application efficiency of container-grown ornamentals HortScience 38 1373 1377
+
+Beeson,R.C.Yeager,T.H.2003Plant canopy affects sprinkler irrigation application efficiency of container-grown ornamentalsHortScience3813731377)| false
+
+- Export Citation
+- Search Google Scholar
+
+Bergeron, O., Lamhamedi, M.S., Margolis, H.A. & Bernier, P.Y. 2004 Irrigation control and physiological responses of nursery-grown black spruce seedling (1+0) cultivated in air-lit containers HortScience 39 599 605
+
+Bergeron,O.Lamhamedi,M.S.Margolis,H.A.Bernier,P.Y.2004Irrigation control and physiological responses of nursery-grown black spruce seedling (1+0) cultivated in air-lit containersHortScience39599605)| false
+
+- Export Citation
+- Search Google Scholar
+
+Bilderback, T.E., Dole, J.M. & Sneed, R.E. 2011 Greenhouse and nursery irrigation practices, p. 808–852. In: Stetson, L.E. and B.Q. Mecham (eds.). Irrigation. 6th Ed. Irrigation Assoc., Falls Church, VA.
+
+Burt, C.M., Clemmens, A.J. & Strelkoff, K.H. 1997 Irrigation performance measures: Efficiency and uniformity J. Irrig. Drain. Eng. 123 423 442
+
+Burt,C.M.Clemmens,A.J.Strelkoff,K.H.1997Irrigation performance measures: Efficiency and uniformityJ. Irrig. Drain. Eng.123423442)| false
+
+- Export Citation
+- Search Google Scholar
+
+Florida Department of Agriculture and Consumer Services 2005 Grades and standards for nursery plants. Division of Plant Industry. p. 94–100. FDACS, Tallahassee, FL.
+
+Florida Department of Agriculture and Consumer Services 2014 Water quality/quantity best management practices for Florida nurseries. DACS P-01267. p. 16
+
+Million, J., Yeager, T. & Albano, J. 2010 Evapotranspiration-based irrigation scheduling for reducing runoff during production of Viburnum odoratissimum (L.) Ker Gawl HortScience 45 1741 1746
+
+Million,J.Yeager,T.Albano,J.2010Evapotranspiration-based irrigation scheduling for reducing runoff during production of Viburnum odoratissimum (L.) Ker GawlHortScience4517411746)| false
+
+- Export Citation
+- Search Google Scholar
+
+Million, J.B., Ritchie, J.T., Yeager, T.H., Larsen, C.A., Warner, C.D. & Albano, J.P. 2011 CCROP—Simulation model for container-grown nursery plant production Sci. Hort. 130 874 886
+
+Million,J.B.Ritchie,J.T.Yeager,T.H.Larsen,C.A.Warner,C.D.Albano,J.P.2011CCROP—Simulation model for container-grown nursery plant productionSci. Hort.130874886)| false
+
+- Export Citation
+- Search Google Scholar
+
+Murray, J.D., Lea-Cox, J.D. & Ross, D.S. 2004 Time domain reflectometery accurately monitors and controls irrigation water applications Acta Hort. 633 75 82
+
+Murray,J.D.Lea-Cox,J.D.Ross,D.S.2004Time domain reflectometery accurately monitors and controls irrigation water applicationsActa Hort.6337582)| false
+
+- Export Citation
+- Search Google Scholar
+
+Owen, J.S., Warren, S.L. & Bilderback, T.E. 2007 A gravimetric approach to real-time monitoring of substrate wetness in container-grown nursery crops Acta Hort. 819 317 324
+
+Owen,J.S.Warren,S.L.Bilderback,T.E.2007A gravimetric approach to real-time monitoring of substrate wetness in container-grown nursery cropsActa Hort.819317324)| false
+
+- Export Citation
+- Search Google Scholar
+
+Schuch, U.K. & Burger, D.W. 1997 Water use and crop coefficients of woody ornamentals in containers J. Amer. Soc. Hort. Sci. 122 727 734
+
+Schuch,U.K.Burger,D.W.1997Water use and crop coefficients of woody ornamentals in containersJ. Amer. Soc. Hort. Sci.122727734)| false
+
+- Export Citation
+- Search Google Scholar
+
+Yeager, T.H. & Beeson, R.C. 1996 Irrigation nozzle height influences water captured by containers. Proc. South. Nursery Assn. Res. Conf. 41:363–365
+
+Received: 19 Nov 2014
+
+Accepted: 24 Dec 2014
+
+Published print: 01 Mar 2015
+
+Export Figures
+
+View in gallery
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+View in gallery
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+- Close
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+Export References
+
+.ris
+
+ProCite
+
+RefWorks
+
+Reference Manager
+
+.bib
+
+BibTeX
+
+Zotero
+
+.enw
+
+EndNote
+
+Beeson, R.C. 2010 Modeling actual evapotranspiration of Viburnum odoratissimum during production from rooted cuttings to market size plants in 11.4-L containers HortScience 45 1260 1264
+
+Beeson,R.C.2010Modeling actual evapotranspiration of Viburnum odoratissimum during production from rooted cuttings to market size plants in 11.4-L containersHortScience4512601264)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. 2011 Weighing lysimeters for quantifying water use and studies of controlled water stress for crops grown in low bulk density substrates Agr. Water Mgt. 98 967 976
+
+Beeson,R.C.2011Weighing lysimeters for quantifying water use and studies of controlled water stress for crops grown in low bulk density substratesAgr. Water Mgt.98967976)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C., Arnold, M.A., Bilderback, T.E., Bolusky, B., Chandlef, S., Gramling, H.M., Lea-Cox, J.D., Harris, J.R., Klinger, P.J., Mathers, H.M., Ruter, J.M. & Yeager, T.H. 2004 Strategic vision of container nursery irrigation in the next ten years J. Environ. Hort. 22 113 115
+
+Beeson,R.C.Arnold,M.A.Bilderback,T.E.Bolusky,B.Chandlef,S.Gramling,H.M.Lea-Cox,J.D.Harris,J.R.Klinger,P.J.Mathers,H.M.Ruter,J.M.Yeager,T.H.2004Strategic vision of container nursery irrigation in the next ten yearsJ. Environ. Hort.22113115)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. & Knox, G.W. 1991 Analysis of efficiency of overhead irrigation in container production HortScience 26 848 850
+
+Beeson,R.C.Knox,G.W.1991Analysis of efficiency of overhead irrigation in container productionHortScience26848850)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. & Yeager, T.H. 2003 Plant canopy affects sprinkler irrigation application efficiency of container-grown ornamentals HortScience 38 1373 1377
+
+Beeson,R.C.Yeager,T.H.2003Plant canopy affects sprinkler irrigation application efficiency of container-grown ornamentalsHortScience3813731377)| false
+
+- Export Citation
+- Search Google Scholar
+
+Bergeron, O., Lamhamedi, M.S., Margolis, H.A. & Bernier, P.Y. 2004 Irrigation control and physiological responses of nursery-grown black spruce seedling (1+0) cultivated in air-lit containers HortScience 39 599 605
+
+Bergeron,O.Lamhamedi,M.S.Margolis,H.A.Bernier,P.Y.2004Irrigation control and physiological responses of nursery-grown black spruce seedling (1+0) cultivated in air-lit containersHortScience39599605)| false
+
+- Export Citation
+- Search Google Scholar
+
+Bilderback, T.E., Dole, J.M. & Sneed, R.E. 2011 Greenhouse and nursery irrigation practices, p. 808–852. In: Stetson, L.E. and B.Q. Mecham (eds.). Irrigation. 6th Ed. Irrigation Assoc., Falls Church, VA.
+
+Burt, C.M., Clemmens, A.J. & Strelkoff, K.H. 1997 Irrigation performance measures: Efficiency and uniformity J. Irrig. Drain. Eng. 123 423 442
+
+Burt,C.M.Clemmens,A.J.Strelkoff,K.H.1997Irrigation performance measures: Efficiency and uniformityJ. Irrig. Drain. Eng.123423442)| false
+
+- Export Citation
+- Search Google Scholar
+
+Florida Department of Agriculture and Consumer Services 2005 Grades and standards for nursery plants. Division of Plant Industry. p. 94–100. FDACS, Tallahassee, FL.
+
+Florida Department of Agriculture and Consumer Services 2014 Water quality/quantity best management practices for Florida nurseries. DACS P-01267. p. 16
+
+Million, J., Yeager, T. & Albano, J. 2010 Evapotranspiration-based irrigation scheduling for reducing runoff during production of Viburnum odoratissimum (L.) Ker Gawl HortScience 45 1741 1746
+
+Million,J.Yeager,T.Albano,J.2010Evapotranspiration-based irrigation scheduling for reducing runoff during production of Viburnum odoratissimum (L.) Ker GawlHortScience4517411746)| false
+
+- Export Citation
+- Search Google Scholar
+
+Million, J.B., Ritchie, J.T., Yeager, T.H., Larsen, C.A., Warner, C.D. & Albano, J.P. 2011 CCROP—Simulation model for container-grown nursery plant production Sci. Hort. 130 874 886
+
+Million,J.B.Ritchie,J.T.Yeager,T.H.Larsen,C.A.Warner,C.D.Albano,J.P.2011CCROP—Simulation model for container-grown nursery plant productionSci. Hort.130874886)| false
+
+- Export Citation
+- Search Google Scholar
+
+Murray, J.D., Lea-Cox, J.D. & Ross, D.S. 2004 Time domain reflectometery accurately monitors and controls irrigation water applications Acta Hort. 633 75 82
+
+Murray,J.D.Lea-Cox,J.D.Ross,D.S.2004Time domain reflectometery accurately monitors and controls irrigation water applicationsActa Hort.6337582)| false
+
+- Export Citation
+- Search Google Scholar
+
+Owen, J.S., Warren, S.L. & Bilderback, T.E. 2007 A gravimetric approach to real-time monitoring of substrate wetness in container-grown nursery crops Acta Hort. 819 317 324
+
+Owen,J.S.Warren,S.L.Bilderback,T.E.2007A gravimetric approach to real-time monitoring of substrate wetness in container-grown nursery cropsActa Hort.819317324)| false
+
+- Export Citation
+- Search Google Scholar
+
+Schuch, U.K. & Burger, D.W. 1997 Water use and crop coefficients of woody ornamentals in containers J. Amer. Soc. Hort. Sci. 122 727 734
+
+Schuch,U.K.Burger,D.W.1997Water use and crop coefficients of woody ornamentals in containersJ. Amer. Soc. Hort. Sci.122727734)| false
+
+- Export Citation
+- Search Google Scholar
+
+Yeager, T.H. & Beeson, R.C. 1996 Irrigation nozzle height influences water captured by containers. Proc. South. Nursery Assn. Res. Conf. 41:363–365
+
+Jeff B. Million
+
+Jeff B. Million Department of Environmental Horticulture, University of Florida, IFAS, 1545 Fifield Hall, Gainesville, FL 32611-0670Search for other papers by Jeff B. Million in Google Scholar
+
+and
+
+Thomas H. Yeager
+
+Thomas H. Yeager Department of Environmental Horticulture, University of Florida, IFAS, 1545 Fifield Hall, Gainesville, FL 32611-0670Search for other papers by Thomas H. Yeager in Google Scholar
+
+## Contributor Notes
+
+This research was supported by the Southwest Florida Water Management District and Alafia River, Hillsborough River, Peace River, and Withlacoochee River Basin Boards. Mention of trade names does not constitute an endorsement.
+
+1To whom reprint requests should be addressed; e-mail jmillion@ufl.edu.
+
+| All Time | Past Year | Past 30 Days |
+| --- | --- | --- |
+| Abstract Views | 0 | 0 | 0 |
+| Full Text Views | 1533 | 1084 | 95 |
+| PDF Downloads | 270 | 57 | 3 |
+
+## Share Link
+
+---
+
+Copy this link, or click below to email it to a friend
+
+Email this content
+
+or copy the link directly:
+
+https://journals.ashs.org/hortsci/view/journals/hortsci/50/3/article-p442.xml
+
+The link was not copied. Your current browser may not support copying via this button.
+
+Link copied successfully
+
+Copy link
+
+---
+
+Share on facebook Share on linkedin Share on twitter
+
+HortScience
+
+Issue Date: 01 Mar 2015 Online ISSN: 2327-9834
+
+Volume 50: Issue 3
+
+Volume: 60 (2025)
+
+Show Items
+
+Volume: 59 (2024)
+
+Show Items
+
+Volume: 58 (2023)
+
+Show Items
+
+Volume: 57 (2022)
+
+Show Items
+
+Volume: 56 (2021)
+
+Show Items
+
+Volume: 55 (2020)
+
+Show Items
+
+Volume: 54 (2019)
+
+Show Items
+
+Volume: 53 (2018)
+
+Show Items
+
+Volume: 52 (2017)
+
+Show Items
+
+Volume: 51 (2016)
+
+Show Items
+
+Volume: 50 (2015)
+
+Show Items
+
+Volume: 49 (2014)
+
+Show Items
+
+Volume: 48 (2013)
+
+Show Items
+
+Volume: 47 (2012)
+
+Show Items
+
+Volume: 46 (2011)
+
+Show Items
+
+Volume: 45 (2010)
+
+Show Items
+
+Volume: 44 (2009)
+
+Show Items
+
+Volume: 43 (2008)
+
+Show Items
+
+Volume: 42 (2007)
+
+Show Items
+
+Volume: 41 (2006)
+
+Show Items
+
+Volume: 40 (2005)
+
+Show Items
+
+Volume: 39 (2004)
+
+Show Items
+
+Volume: 38 (2003)
+
+Show Items
+
+Volume: 37 (2002)
+
+Show Items
+
+Volume: 36 (2001)
+
+Show Items
+
+Volume: 35 (2000)
+
+Show Items
+
+Volume: 34 (1999)
+
+Show Items
+
+Volume: 33 (1998)
+
+Show Items
+
+Volume: 32 (1997)
+
+Show Items
+
+Volume: 31 (1996)
+
+Show Items
+
+Volume: 30 (1995)
+
+Show Items
+
+Volume: 29 (1994)
+
+Show Items
+
+Volume: 28 (1993)
+
+Show Items
+
+Volume: 27 (1992)
+
+Show Items
+
+Volume: 26 (1991)
+
+Show Items
+
+Volume: 25 (1990)
+
+Show Items
+
+Volume: 24 (1989)
+
+Show Items
+
+Volume: 23 (1988)
+
+Show Items
+
+Volume: 22 (1987)
+
+Show Items
+
+Volume: 21 (1986)
+
+Show Items
+
+Volume: 20 (1985)
+
+Show Items
+
+Volume: 19 (1984)
+
+Show Items
+
+Volume: 18 (1983)
+
+Show Items
+
+Volume: 17 (1982)
+
+Show Items
+
+Volume: 16 (1981)
+
+Show Items
+
+Volume: 15 (1980)
+
+Show Items
+
+Volume: 14 (1979)
+
+Show Items
+
+Volume: 13 (1978)
+
+Show Items
+
+Volume: 12 (1977)
+
+Show Items
+
+Volume: 11 (1976)
+
+Show Items
+
+Volume: 10 (1975)
+
+Show Items
+
+Volume: 9 (1974)
+
+Show Items
+
+Volume: 8 (1973)
+
+Show Items
+
+Volume: 7 (1972)
+
+Show Items
+
+Volume: 6 (1971)
+
+Show Items
+
+Volume: 5 (1970)
+
+Show Items
+
+Volume: 4 (1969)
+
+Show Items
+
+Volume: 3 (1968)
+
+Show Items
+
+Volume: 2 (1967)
+
+Show Items
+
+Volume: 1 (1966)
+
+Show Items
+
+Search
+
+Issue Journal
+
+###### Headings
+
+- Conclusions
+- Results and Discussion
+- Materials and Methods
+
+###### Figures
+
+Export Figures
+
+View in gallery
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+View in gallery
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+View in gallery
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+- Close
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Arrangement of test plants used to measure the effect of plant size, container size, and container spacing on the capture of sprinkler irrigation (Expt. 2). Seven test plants were surrounded by 12 border (B) plants.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of plants size index on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made at the widest spacing tested for each species and plant size group (Table 2). CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Effect of area ratio (AR = area allotted container/top area of container) on the irrigation capture factor (CF) of Juniperus chinensis ‘Parsonii’ (A–B), Rhaphiolepis indica (C–D), and Ligustrum japonicum (E–F) grown in 16-cm diameter (A, C, E) and 27-cm (B, D, F) diameter containers (Expt. 2). Symbols represent the mean of 21 measurements made for three plant size groups tested at four spacings per species and container size. CF = volume of sprinkler irrigation water captured by the container divided by the volume that would be captured by the container without a plant.
+
+- Download Powerpoint Slide --
+- View raw image
+
+--
+
+Relationship between predicted and observed irrigation capture factor (CF) using a model based on plant size, container size, container spacing, and maximum irrigation capture. Symbols represent the mean of 21 observations for each of 72 treatments (three species × two container sizes × three plant size groups × four spacings).
+
+###### TrendMD Widget
+
+Advertisement
+
+Advertisement
+
+Home Who We Are Membership Career Center Certifications Conferences Publications Online Store Contributions
+
+Terms of Use Rights & Permissions For Librarians For Advertisers Privacy Policy Contact Us
+
+Headquarters:
+
+1018 Duke Street
+
+Alexandria, VA 22314
+
+Phone: 703.836.4606
+
+Email: webmaster@ashs.org
+
+© 2018-2025 American Society for Horticultural Science
+
+Powered by PubFactory
+
+- 198.37.121.19
+- [198.37.121.19]
+
+View Expanded
+
+View Table
+
+View Full Size
+
+--

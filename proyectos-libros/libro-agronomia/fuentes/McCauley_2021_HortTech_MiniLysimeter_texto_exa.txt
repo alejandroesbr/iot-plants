@@ -1,0 +1,638 @@
+# Reviewing Mini-lysimeter Controlled Irrigation in Container Crop Systems in: HortTechnology Volume 31 Issue 6 (2021)
+URL: https://journals.ashs.org/horttech/view/journals/horttech/31/6/article-p634.xml
+Published: 2021-12-01
+
+Jump to Content
+
+This site uses cookies, tags, and tracking settings to store information that help give you the very best browsing experience. Dismiss this warning
+
+HortTechnology
+
+Issue Date: 01 Dec 2021 Online ISSN: 1943-7714
+
+Search
+
+Issue Journal
+
+Advertisement
+
+Advertisement
+
+###### Article Sections
+
+Considerations for system accuracy
+
+- Calibration
+
+Applications of mini-lysimeter use in research
+
+- Irrigation control
+- Model calibration
+
+###### Article Figures
+
+Export Figures
+
+View in gallery
+
+Fig. 1.
+
+The photos show examples of field-scale precision weighing lysimeters. The large white cubes (left) are inner and outer steel tanks for the lysimeters: 3.25 ft wide × 5.0 ft long × 5.5 ft deep. These were installed under rows of trailing blackberry (right) at Oregon State University, North Willamette Research and Extension Center, Aurora, OR. 1 ft = 0.3048 m. Photos courtesy of D. Bryla.
+
+View in gallery
+
+Fig. 2.
+
+An example of a mini-lysimeter assembly and load cell configuration with a bending-beam single-point load cell fastened between two plates. A container can be placed directly in the center of the top platform so the change in weight of the container reflects a direct measure of container evapotranspiration, assuming all other components of the water balance are known.
+
+View in gallery
+
+Fig. 3.
+
+An array of mini-lysimeters, with each stacked pair measuring 30 1 ft = 0.3048 m. 10 cm. Nursery-trade 1-gal nursery pots [volume, 0.71 gal (2.688 L)] are used in a “dry-down” experiment in which groups of pot weights are averaged to control overhead irrigation in particular zones at specific thresholds. 1 cm = 0.3937 inch.
+
+- Literature cited
+
+- Close
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 1.
+
+The photos show examples of field-scale precision weighing lysimeters. The large white cubes (left) are inner and outer steel tanks for the lysimeters: 3.25 ft wide × 5.0 ft long × 5.5 ft deep. These were installed under rows of trailing blackberry (right) at Oregon State University, North Willamette Research and Extension Center, Aurora, OR. 1 ft = 0.3048 m. Photos courtesy of D. Bryla.
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 2.
+
+An example of a mini-lysimeter assembly and load cell configuration with a bending-beam single-point load cell fastened between two plates. A container can be placed directly in the center of the top platform so the change in weight of the container reflects a direct measure of container evapotranspiration, assuming all other components of the water balance are known.
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 3.
+
+An array of mini-lysimeters, with each stacked pair measuring 30 1 ft = 0.3048 m. 10 cm. Nursery-trade 1-gal nursery pots [volume, 0.71 gal (2.688 L)] are used in a “dry-down” experiment in which groups of pot weights are averaged to control overhead irrigation in particular zones at specific thresholds. 1 cm = 0.3937 inch.
+
+###### Related Content
+
+- Next Article
+
+## Reviewing Mini-lysimeter Controlled Irrigation in Container Crop Systems
+
+Authors:
+
+Dalyn McCauley
+
+Dalyn McCauley Department of Horticulture, Oregon State University, Corvallis, OR, 97333 North Willamette Research and Extension Center, Oregon State University, Aurora, OR, 97002 Search for other papers by Dalyn McCauley in This Site Google Scholar
+
+,
+
+Alexander Levin
+
+Alexander Levin Department of Horticulture, Oregon State University, Corvallis, OR, 97333 Southern Oregon Research and Extension Center, Oregon State University, Central Point, OR, 97502 Search for other papers by Alexander Levin in This Site Google Scholar
+
+, and
+
+Lloyd Nackley
+
+Lloyd Nackley Department of Horticulture, Oregon State University, Corvallis, OR, 97333 North Willamette Research and Extension Center, Oregon State University, Aurora, OR, 97002 Search for other papers by Lloyd Nackley in This Site Google Scholar
+
+Click on author name to view affiliation information
+
+Article Category: Research Article Online Publication Date: 18 Oct 2021
+
+Page(s): 634–641 Volume/Issue: Volume 31: Issue 6
+
+DOI: https://doi.org/10.21273/HORTTECH04826-21
+
+Open Access
+
+Download PDF
+
+Cite this Article Get Citation Alerts Get eTOC Alerts Get Permissions
+
+## Abstract
+
+This study reviews how mini-lysimeters have been used effectively to optimize irrigation control in container horticulture production. Lysimeters are devices that measure evapotranspiration (ET) from the water balance of a fixed soil volume. The primary components of lysimeter-controlled irrigation are load cell sensors, a multiplexer, a data logger, a controller, and solenoid valves. The two common mini-lysimeter systems are platform lysimeters and suspension lysimeters. In these systems, a bending-beam single-point load cell is fastened between two plates, and a container is placed directly on the top platform. Platform lysimeters are commonly used for smaller pot sizes, and suspension lysimeters have been used for large shade trees up to 2.8 m tall and weighing 225 kg. Mini-lysimeters have been used for decades to calibrate ET models and create on-demand irrigation control programs that replenish plant daily water use or maintain deficit conditions. Research has demonstrated that lysimeter-based irrigation can respond more effectively to seasonal and diurnal variations in water demand, increasing irrigation cycles when evaporative demand is high, and decreasing irrigation cycles when demand is low. A strength of these systems is that for containerized plants, such as nursery production systems, mini-lysimeters capture whole-plant water use, which presents a more holistic measure compared with soil moisture sensors or leaf moisture sensors.
+
+Keywords: crop water requirement; drainage; nursery; precision; water use
+
+The development of more efficient irrigation technology for horticulture is important as available water becomes restricted (Food and Agriculture Organization of the United Nations, 2017), and there is increasing regulation on nonpoint source pollution (Fulcher et al., 2016). Current irrigation strategies for nursery systems, including greenhouses, container nurseries, and field-grown nurseries, are based primarily on grower intuition and experience, and, consequently, crops are routinely overirrigated. Overirrigation increases pumping costs, plant susceptibility to pathogens (Lichtenberg et al., 2013), and nutrient leaching and contamination of surrounding waters (Fulcher et al., 2016). Irrigation scheduling for nursery crops is particularly complex because of the variety of species grown and differences in production systems, growing media, and delivery systems (Beeson, 2011). These factors all influence specific crop water requirements, making it impractical to determine a generalized irrigation solution. For these reasons, incorporating measurements of actual crop evapotranspiration (ETa) in irrigation control platforms is particularly important to optimize irrigation scheduling in nursery production systems (Beeson and Chen, 2018).
+
+A robust method for determining ETa is using a lysimeter. Lysimeters are devices that calculate ETa from the water balance of a fixed soil volume. There are two primary types of lysimeters: weighing and nonweighing. Nonweighing lysimeters (often, drainage lysimeters) determine ETa indirectly by collecting a volume of water drained from the container and subtracting it from a known volume of water from irrigation and precipitation. The time it takes to accumulate a measurable volume of drainage reduces measurement resolution; therefore, ETa measurements from drainage lysimeters are only reliable when summed over weekly (or longer) periods (Allen et al., 2011). In contrast, weighing lysimeters measure ETa directly by the change in weight of the container and can provide accurate ETa data over periods as short as 30 min (Allen et al., 2011; Beeson, 2011).
+
+Historically, lysimeters have been used in agronomic field crops. A field lysimeter should be installed in the middle of a uniform crop, 50 m from any edge, and filled with the same vegetation and soil type as the surrounding field (Allen et al., 2011). The measurements from the lysimeter are used to characterize ETa for the entire field to develop crop coefficients (Kc) for irrigation scheduling (Fig. 1). To estimate ET for a specific crop (ETc) and growth stage, the reference ET (ETo) is multiplied by a crop coefficient (ETc = Kc × ETo). The crop coefficient is a ratio between ETo and the measured ETa [Kc = ETa/ETo (Allen et al., 1998)]. Although weighing lysimeters have been a standard for calibrating ET models and developing crop coefficients for agronomic crops, lysimeter measurements of ET are sensitive to environmental factors and are prone to error. A review by Allen et al. (2011) indicated that potential sources of measurement error in field lysimeters are primarily the result of lysimeter containers being unrepresentative of the surrounding field conditions. Limitations include restricted rooting depth, disturbed soil within the container changing the soil hydraulic properties, increased container temperatures drying out the soil or causing condensation, and boundary effects on vegetation grown inside the lysimeter (Allen et al., 2011). As a result, ET values obtained from lysimeter measurements cannot always be scaled directly to represent large acreages. The potential sources of error associated with field lysimeters are less relevant in container production systems, such as nurseries and for some small fruit, where the objective is to measure the ET of a single container to inform irrigation scheduling directly for similar containers.
+
+View Full Size
+
+Fig. 1.
+
+The photos show examples of field-scale precision weighing lysimeters. The large white cubes (left) are inner and outer steel tanks for the lysimeters: 3.25 ft wide × 5.0 ft long × 5.5 ft deep. These were installed under rows of trailing blackberry (right) at Oregon State University, North Willamette Research and Extension Center, Aurora, OR. 1 ft = 0.3048 m. Photos courtesy of D. Bryla.
+
+Citation: HortTechnology 31, 6; 10.21273/HORTTECH04826-21
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+Lysimeters that have been scaled down for use with potted plants are often referred to as mini-lysimeters (Beeson, 2011; Shin and Son, 2015). Because mini-lysimeters provide a direct measure of container ET, they have the potential to be an effective tool for automatic irrigation scheduling in nursery systems. We present a review of the mini-lysimeter technology literature. Mini-lysimeter system designs, performance, and applications are discussed to assess the ability of mini-lysimeters to support a data-driven irrigation control system in production horticulture. The primary objectives of our study include detailing a mini-lysimeter system and the various design options for different specialty crops, highlighting the results from studies incorporating mini-lysimeters to research the soil–plant–atmosphere continuum, and synthesizing conclusions about lysimeter-based irrigation performance in nursery crops compared with traditional timer-based methods.
+
+## Mini-lysimeter system design components
+
+A lysimeter-controlled irrigation system is a feedback-based, closed-loop system. In a closed-loop system, real-time information from the consequences of the previous action is used to evaluate and trigger the next system inputs. For lysimeter-controlled irrigation, this is done by using feedback from sensors that measure the change in weight of a container to inform the timing and duration of irrigation events. The primary components include load cell sensors, a multiplexer, a data logger, a controller, and solenoid valves.
+
+#### Load cell sensor
+
+Load cell sensors (or simply, load cells) are force transducers that convert force into an electrical signal. Load cells are differential analog sensors—meaning, the measurement is based on a voltage difference between two signal wires. The load cell output signal is directly proportional to the excitation voltage, so the output is expressed as the potential difference between the two signal wires per volt of excitation (millivolts per volt).
+
+There are two common types of load cell configurations: four wire and six wire. Four-wire load cells contain two signal wires, an excitation wire, and a ground wire. Six-wire load cells have two extra sense wires that provide the actual voltage at the sensor itself. Six-wire load cells are considered more accurate because they can account for voltage drops between the power source and the sensor that may be caused by cable length or temperature effects.
+
+#### Data logger and multiplexer
+
+The data logger houses the program for querying sensors and controlling irrigation valves. There are two primary options for data logger types: commercial (Beeson, 2011; Prehn et al., 2010; Shin and Son, 2015) or open-source platforms (Vera-Repullo et al., 2015). The major benefits of using commercial platforms are that they are more “plug and play,” include technical support, and have higher quality components to increase accuracy. However, commercial platforms are more expensive, and the number of sensors that can be used in one data logger is limited by the number of differential analog channels (Bello and Van Rensburg, 2017). Open-source single-board computer platforms such as Arduino (Arduino, Ivrea, Italy) or Raspberry Pi (Raspberry Pi Foundation, Cambridge, UK) offer a low-cost option for monitoring and control applications. Open-source platforms are highly customizable and expandable. When interfacing analog load cells with open-source platforms, additional hardware is often necessary such as voltage regulators, amplifiers, signal filters, and analog-to-digital converters. Although individual components are often very cheap, there are high costs associated with the labor involved in building and troubleshooting open-source devices. For an additional cost, peripheral multiplexers can be used to increase the number of load cells that can be used on a data logger (Beeson, 2011). Multiplexers are mechanical relays that select between several input signals (analog or digital) and transmit data over a single output signal to the data logger.
+
+#### Controller and solenoid valves
+
+The data logger houses the program that queries sensors, processes information, and controls actions. However, data loggers often only supply small voltages (3.3–5 V) to peripheral devices, and it is common for solenoid valves that are used to control irrigation to require 12 to 24 V to operate. Because of this, a separate device is necessary to add control features to the system. This can be a commercial controller that can supply greater voltages to digital outputs, or a generic relay board that is used to convert a small electrical signal into movement or force. This actuation from relays can switch on a separate electrical circuit with a much greater voltage or current supply. This allows a 5-V digital output from a data logger to control a higher voltage circuit, such as solenoid valves operating on a 24-V AC circuit.
+
+## Types of mini-lysimeter systems
+
+#### Platform and suspension lysimeters
+
+The two common mini-lysimeter systems are platform lysimeters and suspension lysimeters. In these systems, a bending-beam single-point load cell is fastened in the center of the platform between two plates, and a container is placed directly on the top platform (Fig. 2). Bending-beam load cells are rated for both load capacity and the size of the platform area; as the load increases, so does the platform area. As such, there are space constraints for weighing heavier, larger containers. A potential solution for this is to replace the top-loaded system with a suspension lysimeter system. Suspension lysimeters weigh containers suspended from a tripod or frame by using an s-beam-type load cell that is best suited for tension loading scenarios. Beeson (2011) provides a detailed description of the mechanical components, program logic, and accuracy of suspension lysimeters designed for ornamental nursery crops. The Beeson system (Beeson, 2011) was designed to accommodate large shade trees up to 2.8 m tall and 225 kg in weight. A similar setup was used to monitor transpiration rates of soilless cucumber plants suspended from a greenhouse ceiling (Nikolaou et al., 2018), and also perennial flowers suspended from tripods (Beeson and Chen, 2018).
+
+View Full Size
+
+Fig. 2.
+
+An example of a mini-lysimeter assembly and load cell configuration with a bending-beam single-point load cell fastened between two plates. A container can be placed directly in the center of the top platform so the change in weight of the container reflects a direct measure of container evapotranspiration, assuming all other components of the water balance are known.
+
+Citation: HortTechnology 31, 6; 10.21273/HORTTECH04826-21
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+The change in weight of the container, either on a platform or suspended, is a direct measure of container ET, assuming all other components of the water balance are known. This assumption is reasonable during most periods during which ET is the only water flux in the system; however, it is not valid during periods of irrigation and drainage. As such, many lysimeter systems incorporate features for drainage collection and monitoring. This can be done with a pot-in-pot design in which the cultivated container is placed inside another pot that captures the drainage water (Prehn et al., 2010). Periodically, the volume of drainage water is measured and then emptied to calculate a water balance. Other systems incorporate a complete drainage monitoring subsystem by directing drainage from the cultivated container to a separate reservoir that is weighed by another load cell (Fields et al., 2020; Ruiz-Peñalver et al., 2015). This allows for high-resolution, continuous monitoring of the container water balance during all periods. To increase the accuracy of ET during irrigation events, Shin and Son (2015) added another subsystem that captured and weighed the incoming irrigation. They used two s-beam load cells to suspend a large rectangular platform in a greenhouse, for which the measured weight was an aggregate of six plants on the platform. Two more s-beam load cells were used to suspend the irrigation and drainage tank below the plant platform.
+
+#### Hydraulic lysimeters and manual weighing
+
+For low-cost or low-resource applications, there are also lysimeter designs that do not require sophisticated data loggers and sensors, and rather use analog or manual methods to determine the change in weight of a container. Raphael et al. (2018) developed low-cost mini-hydraulic lysimeters to determine ETa of pepper (Capsicum chinense). Hydraulic lysimeters use a water-filled pipe placed under the loaded container in place of a load cell. A monometer is connected to the pipe to measure the change in pressure that is proportional to the load. Panda et al. (2014) used a similar low-cost hydraulic lysimeter to develop crop coefficients of chili pepper (Capsicum annuum). Hydraulic lysimeters can be a low-cost and less-technical solution that offers adequate accuracy over longer periods. However, they are often inaccurate for periods shorter than 24 h as a result of pressure variations from diurnal temperature changes (Allen et al., 2011).
+
+For applications that do not require ET measurements over short periods, the change in weight of container plants can also be measured periodically and manually to inform irrigation. Dumroese et al. (2015) describe the methods to weigh about 120 plants/d manually to determine irrigation requirements. Manual measurements are achieved by attaching containers to hangers, like a hanging basket. Workers can easily hook the pots to a portable suspension scale and lift the plants to get a weight measurement and assess irrigation needs. Although manual weighing does not provide high-resolution, real-time data on crop water use, it is a good option for facilities that desire more informed crop water management but do not have the budget or resources to implement an automated lysimeter system.
+
+## Considerations for system accuracy
+
+### Calibration
+
+For robust calibration, load cell outputs should be characterized over a range of weights up to the rated capacity. Misra et al. (2011) tested three different calibration methods and found that a six-point calibration with loads increasing from zero to the load cell capacity, and subsequently decreasing back to zero, provided the best results. The loading and unloading of weights provide a test to assess hysteresis error in the load cell output (Bello and Van Rensburg, 2017). Calibration must be done after the load cell is mounted to the structure and after any cable extension so that the weight of the unloaded lysimeter and inherent voltage drops are accounted for in the calibration (Beeson, 2011; Ruiz-Peñalver et al., 2015). Bending-beam load cells are best suited for compression loading scenarios in which there is a single downward force in the center of a plate; therefore, they are sensitive to angular, twisting, or eccentric loading scenarios. For calibration of platform lysimeters, loads should be placed in the center of the weighing platform to minimize the mechanical advantage on the load cell, and placement should be consistent for lysimeter measurements to ensure accuracy and repeatability.
+
+#### Data logger effects
+
+The load cell output is also directly proportional to the excitation voltage, so there should be a consistent and known power source to load cells. An accurate voltage regulator or high-quality data logger should be used to ensure a reliable and consistent excitation voltage. The excitation voltage from a relay multiplexer is also known to deviate slightly. However, it was found that the measured load cell signal does not differ significantly under power-compensated conditions and that correction for multiplexer excitation voltage is not necessary (Misra et al., 2011; Ruiz-Peñalver et al., 2015).
+
+#### Temperature effects
+
+Although load cells commonly include circuitry for temperature compensation, they can still be sensitive to temperature variations in the environment, especially if used outdoors. Load cells routinely exceed their specification for temperature sensitivity, deviating by as much as 5 g·°C−1. As such, the temperature sensitivity of individual load cells should be characterized and corrected for over the range of temperature expected (van Iersel et al., 2013). This is done by recording the response of the load cell signal to a range of temperatures while under constant load. The slope of the regression of recorded weight over air temperature is then used to correct for temperature error in the measurement.
+
+This method has proved effective for correcting load cells (Bello and Van Rensburg, 2017), but other studies have also concluded that the thermal shift in the load cell signal from temperature effects is very small and unlikely to influence long-term lysimetric measurements (Misra et al., 2011). Therefore, the benefits of temperature correction depend on the lysimeter application. Temperature effects have a greater impact on measurements of ET over short periods (<1 d) or when the ET measurement is small, such as with newly planted propagules or seedlings (Beeson, 2011). Other methods to minimize the effects of temperature include painting the load cell body white to reduce the absorption of radiation, covering the structure in a white insulated box, or installing the load cells in-ground (Beeson, 2011).
+
+## Applications of mini-lysimeter use in research
+
+### Model calibration
+
+Mini-lysimeters provide a direct measurement of plant transpiration and soil evaporation over short intervals, and are commonly used as a tool to develop and validate crop water-use models for containerized crops. A goal for model validation is to correlate transpiration measurements, which can be costly or cumbersome to collect, with other environmental variables that are easier to measure, including air temperature, relative humidity, leaf temperature, solar radiation, and wind speed. For example, O’Meara et al. (2013) assessed the feasibility of using simple weather-based models to predict plant water use in greenhouse environments. They used mini-lysimeters to measure daily water loss from containers and monitored the weather variables within a greenhouse. They found that the daily water use of hydrangea (Hydrangea macrophylla) and gardenia (Gardenia jasminoides) was most influenced by the vapor pressure deficit and daily light integral.
+
+Other transpiration models have been derived that are based on plant responses rather than environmental conditions. The FAO-56 Penman-Monteith model estimates ET based on temperature, wind speed, relative humidity, and solar radiation (Allen et al., 1998). Nikolaou et al. (2018) modified the Penman-Monteith model by substituting leaf temperature for vapor pressure deficit and solar radiation. The simplified leaf temperature-based model was validated with a suspension lysimeter. Another study used mini-lysimeters to measure ETa and measurements of canopy area to develop a plant water-use model based on canopy area (Beeson and Chen, 2018).
+
+Development of Kc for agronomic crops has historically been done by using field lysimeters to measure ETa and micrometeorological instruments to measure the parameters necessary to calculate ETo. Some studies have applied the same methodology by using mini-lysimeters to determine Kc for nursery or greenhouse crops. Treder et al. (2017) used rectangular weighing mini-lysimeters to measure the ETa of six ornamental perennial species commonly grown in nurseries, and calculated an hourly ETo using the FAO-56 Penman-Monteith reference ET equation (Allen et al., 1998). O’Meara et al. (2013) calculated Kc of perennial flowers by dividing the daily water use measured by mini-lysimeters inside a greenhouse by estimates of ETo from a weather station outside the greenhouse.
+
+The high resolution of mini-lysimeters has also been used to study the variation of soilless substrates and the variation of plant phenotypes (Fig. 3). Fields et al. (2020) developed a system that measured evaporation and drainage simultaneously from a container of soil using two platform lysimeters. The two-platform setup determined the time for water to pass through peat- and bark-based soils to improve a HYDRUS-3D, soil hydraulics, model. Last, commercial mini-lysimeters, such as the PlantArray system (Plant Di-Tech, Yavne, Israel), have been used in conjunction with soil and atmospheric probes to design a high-resolution, high-throughput diagnostic screening platform (Halperin et al., 2017).
+
+View Full Size
+
+Fig. 3.
+
+An array of mini-lysimeters, with each stacked pair measuring 30 1 ft = 0.3048 m. 10 cm. Nursery-trade 1-gal nursery pots [volume, 0.71 gal (2.688 L)] are used in a “dry-down” experiment in which groups of pot weights are averaged to control overhead irrigation in particular zones at specific thresholds. 1 cm = 0.3937 inch.
+
+Citation: HortTechnology 31, 6; 10.21273/HORTTECH04826-21
+
+Download figure as PowerPoint slide
+
+- Download Figure
+
+### Irrigation control
+
+#### On-demand irrigation control
+
+On-demand irrigation refers to autonomous irrigation control that aims to maintain a constant container weight. On-demand systems use lysimeter measurements to dictate both the timing and the volume of irrigation applied based on a predefined start and stop weight. For example, Prehn et al. (2010) used this method to maintain container weight to within 94% to 98% of saturation. To do this, they determined the weight setpoint by measuring the weight of a container at saturation. The on-demand irrigation was programmed to irrigate when the container reached 94% of the setpoint weight and ran until the substrate returned to 98% of the setpoint weight. Hunt and McDonald (2015) used a similar on-demand method in which irrigation was triggered when the container weight reached 85% of saturation, and irrigation continued until saturation was met again. Both studies found that the on-demand method was able to produce plants of marketable quality while using less water than traditional timer-based methods. The depletion thresholds in both studies were defined previously according to acceptable moisture content for the specific species and growing media, which is an important prerequisite for successful sensor-controlled irrigation control. A notable complication of using on-demand methods is that the setpoint weight must be redefined periodically to account for increases in plant biomass (Prehn et al., 2010). These periods depend on plant biomass accumulation rates that need to be known or estimated ahead of time.
+
+#### Replenish daily water use
+
+Other lysimeter-controlled irrigation programs can be programmed to adjust for increases in plant biomass. Rather than irrigating automatically to maintain a constant container weight or water content, irrigation events can be programmed to occur on a fixed schedule and only replace the water lost since the last irrigation. This is done by measuring the container weight immediately before and after irrigation events to determine a precise volume of water to apply. O’Meara et al. (2013) used mini-lysimeters to calculate the plant daily water use by irrigating at night, when ET was considered negligible, and comparing pot weights at field capacity to pot weights the previous day. Any weight increases were attributed to plant growth. With this method, the starting weight is defined every day, and recalibration to account for plant biomass is not necessary if the increase in plant biomass over the course of the day is negligible (Shelford et al., 2004).
+
+Beeson (2011) describes a similar method that used the cumulative ET over the course of a day to determine whether an irrigation event should occur and at what volume. If ET was greater than a predefined value, an irrigation event was triggered at midnight. The volume of the irrigation event was equal to the ET multiplied by an adjustment factor. The adjustment factor allows for a fractional increase or decrease in irrigation to be applied to account for different varieties or growth stages, as well as for nonuniform irrigation or drought stress applications. During times of high evaporative demand, a midday irrigation might be triggered as well to replace the ET lost from dawn to solar noon. This lysimeter-controlled irrigation method was used successfully to study the dynamics of plant-available water for container-grown woody shrubs (Beeson, 2006), to study the effect of canopy closure on ETo (Beeson, 2010), and to quantify daily water use for woody ornamentals (Beeson, 2007).
+
+#### Deficit irrigation
+
+Mini-lysimeters were used to impose precision water stress and assess the drought responses of container-grown peach [Prunus persica (Wheeler et al., 2019)] and cherry [Prunus avium (Stott et al., 2019)]. In these studies, tree transpiration rates were calculated every 30 min. Summing these incremental changes at midnight provided a cumulative transpiration total that was used as a metric to control irrigation timing. Trees were irrigated when daily cumulative transpiration decreased to less than a preprogrammed threshold that represented an approximate 80% decline from peak transpiration rates. This threshold was selected because it was associated with visible leaf wilt. This method of using a reduction in transpiration rate as an irrigation trigger allows for precise control of container water status based on the plant’s physiological response to drought.
+
+## Improved irrigation efficiency
+
+A limited number of studies have evaluated the performance of lysimeter-controlled irrigation systems compared with traditional timer-based or weather-based irrigation scheduling. Most studies conclude that lysimeter-controlled irrigation conserves water while producing plants similar in size and quality to those grown with timer-based irrigation (Table 1).
+
+Table 1.
+
+A list of the studies highlights the various of research applications and crops for which mini-lysimeters have been used in horticultural production systems; there are many other examples for which mini-lysimeters have also been used for nonhorticultural production systems.
+
+View Table
+
+As described previously, Hunt and McDonald (2015) compared a lysimeter-controlled system to a timer-based and an ET-based irrigation control system. They found that the lysimeter system used 29% less water than ET-based irrigation, and 42% less water than the timer-based irrigation with similar plant size and quality. Leaf area, growth rates, and marketability of orange jasmine (Murraya paniculata) grown with lysimeter-controlled irrigation were not significantly different from the plants grown with timer-based irrigation. However, in a destructive harvest, plant biomass after 1 year was compared with seedling weight at the beginning of the study. They found the total increase in plant dry weight was greater with timer-based irrigation, indicating that more water from the timer-based method produced plants with a greater overall annual growth rate.
+
+In a similar study, Prehn et al. (2010) compared a lysimeter-controlled system and a timer-based system and found there was no difference in the total water use across the season, but the lysimeter-controlled irrigation system was able to match more effectively the seasonal and diurnal variations in plant water demand. When ET was low, the lysimeter-based irrigation system used 79% less water daily than the timer-based method. However, when ET was at its peak, the lysimeter-controlled system tracked the increased demand and applied 20% more water than the timer-based system. Despite differences in applied water volume throughout the season, bearberry cotoneaster (Cotoneaster dammerii) grown with mini-lysimeters had equal biomass compared with the timer-based irrigation (Prehn et al., 2010). They also documented a significant difference in the volume of leachate between the two treatments. The on-demand lysimeter-based system resulted in a leaching fraction of 6% compared with a prescribed 20% for the timer-based irrigation. The reduction in leaching fraction resulted in greater concentrations of phosphorus and potassium in the plant shoots; however, there were no significant differences in nitrogen concentration between the treatments. This indicates lysimeter-based irrigation was able to retain more nutrients for uptake by the plants.
+
+Lysimeter-based irrigation systems were also able to respond more effectively to diurnal variability in ET demand. Prehn et al. (2010) found that as ET demand increased during the peak of the season, the number of irrigation cycles performed by the lysimeter system increased to as much as seven times per day, and the first irrigation event was initiated earlier in the day. This result was consistent with other studies that observed when evaporative demand was low (such as during rain); lysimeter-controlled irrigation events only occurred once every 2 to 3 d compared with a preprogrammed twice-daily schedule (Hunt and McDonald, 2015). A shift in irrigation in response to weather indicates that on-demand lysimeter-based irrigation can match real-time plant water demand.
+
+## Conclusion
+
+Mini-lysimeters used in nursery and greenhouse crops have become powerful tools for measuring ETa of container plants accurately, calibrating crop models, assessing plant physiological traits, and using water resources efficiently. When lysimeter-controlled irrigation systems are compared with more traditional methods, they reduce water use and nutrient leaching, and can produce plants of the same quality. Because lysimeters measure ET over short periods, they can inform more sophisticated irrigation scheduling, such as applying precision water deficits. On-demand lysimeter-based irrigation can respond more effectively to seasonal and diurnal variations in water demand, increasing irrigation cycles when evaporative demand is high, and decreasing irrigation cycles when evaporative demand is low. For these reasons, lysimeter-controlled irrigation technology is an effective solution for the container nursery industry in a water-limited future. However, there is limited research that evaluates the economic feasibility of using mini-lysimeters to control irrigation in production nursery environments.
+
+For mini-lysimeter technology to extend beyond research and become prevalent in commercial nurseries, more research needs to be done to answer questions that are pertinent to growers and water managers. Factors such as scalability, affordability, and ease of use are important aspects that dictate the adoption and use of any technology by growers. For example, the number of lysimeters needed in a single irrigation zone to represent spatial variability accurately needs to be assessed. Costs of capital investment, maintenance, and labor associated with deploying lysimeter-controlled irrigation need to be weighed against potential savings from a reduction in water use, nutrient leaching, and pumping costs. Efforts should be made to develop user-friendly software so that growers can customize and troubleshoot an irrigation program. These are important gaps in the knowledge base that should be addressed to facilitate the adoption of lysimeter-based and other sensor-based irrigation technologies in production nurseries.
+
+Units
+
+View Table
+
+## Literature cited
+
+Allen, R.G., Pereira, L.S., Howell, T.A. & Jensen, M.E. 2011 Evapotranspiration information reporting: Factors governing measurement accuracy Agr. Water Mgt. 98 899 920 https://doi.org/10.1016/j.agwat.2010.12.015
+
+Allen,R.G. Pereira,L.S. Howell,T.A. Jensen,M.E. 2011Evapotranspiration information reporting: Factors governing measurement accuracyAgr. Water Mgt.98899920https://doi.org/10.1016/j.agwat.2010.12.01510.1016/j.agwat.2010.12.015)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Allen, R.G., Pereira, L.S., Raes, D. & Smith, M. 1998 FAO irrigation drainage. Paper no. 56 Food and Agriculture Organization of the United Nations Rome, Italy
+
+Allen,R.G. Pereira,L.S. Raes,D. Smith,M. 1998FAO irrigation drainage. Paper no. 56Food and Agriculture Organization of the United NationsRome, Italy)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. 2006 Relationship of plant growth and actual evapotranspiration to irrigation frequency based on management allowed deficits for container nursery stock J. Amer. Soc. Hort. Sci. 131 140 148 https://doi.org/10.21273/JASHS.131.1.140
+
+Beeson,R.C. 2006Relationship of plant growth and actual evapotranspiration to irrigation frequency based on management allowed deficits for container nursery stockJ. Amer. Soc. Hort. Sci.131140148https://doi.org/10.21273/JASHS.131.1.14010.21273/JASHS.131.1.140)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2007 Determining plant-available water of woody ornamentals in containers in situ during production HortScience 42 1700 1704 https://doi.org/10.21273/HORTSCI.42.7.1700
+
+Beeson,R.C. 2007Determining plant-available water of woody ornamentals in containers in situ during productionHortScience4217001704https://doi.org/10.21273/HORTSCI.42.7.170010.21273/HORTSCI.42.7.1700)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2010 Response of evapotranspiration of Viburnum odoratissimum to canopy closure and the implications for water conservation during production and in landscapes HortScience 45 359 364 https://doi.org/10.21273/HORTSCI.45.3.359
+
+Beeson,R.C. 2010Response of evapotranspiration of Viburnum odoratissimum to canopy closure and the implications for water conservation during production and in landscapesHortScience45359364https://doi.org/10.21273/HORTSCI.45.3.35910.21273/HORTSCI.45.3.359)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2011 Weighing lysimeter systems for quantifying water use and studies of controlled water stress for crops grown in low bulk density substrates Agr. Water Mgt. 98 967 976 https://doi.org/10.1016/j.agwat.2011.01.005
+
+Beeson,R.C. 2011Weighing lysimeter systems for quantifying water use and studies of controlled water stress for crops grown in low bulk density substratesAgr. Water Mgt.98967976https://doi.org/10.1016/j.agwat.2011.01.00510.1016/j.agwat.2011.01.005)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R. & Chen, J. 2018 Quantification of daily water requirements of container-grown Calathea and Stromanthe produced in a shaded greenhouse Water 10 1194 https://doi.org/10.3390/w10091194
+
+Beeson,R. Chen,J. 2018Quantification of daily water requirements of container-grown Calathea and Stromanthe produced in a shaded greenhouseWater101194https://doi.org/10.3390/w1009119410.3390/w10091194)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Bello, Z.A. & Van Rensburg, L.D. 2017 Development, calibration and testing of a low-cost small lysimeter for monitoring evaporation and transpiration Irr. Drain. 66 263 272 https://doi.org/10.1002/ird.2095
+
+Bello,Z.A. Van Rensburg,L.D. 2017Development, calibration and testing of a low-cost small lysimeter for monitoring evaporation and transpirationIrr. Drain.66263272https://doi.org/10.1002/ird.209510.1002/ird.2095)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Bryla, D.R., Trout, T.J. & Ayars, J.E. 2010 Weighing lysimeters for developing crop coefficients and efficient irrigation practices for vegetable crops HortScience 45 1597 1604 https://doi.org/10.21273/HORTSCI.45.11.1597
+
+Bryla,D.R. Trout,T.J. Ayars,J.E. 2010Weighing lysimeters for developing crop coefficients and efficient irrigation practices for vegetable cropsHortScience4515971604https://doi.org/10.21273/HORTSCI.45.11.159710.21273/HORTSCI.45.11.1597)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Dumroese, R.K., Pinto, J.R. & Montville, M.E. 2015 Using container weights to determine irrigation needs: A simple method Native Plants J. 16 67 71 https://doi.org/10.3368/npj.16.1.67
+
+Dumroese,R.K. Pinto,J.R. Montville,M.E. 2015Using container weights to determine irrigation needs: A simple methodNative Plants J.166771https://doi.org/10.3368/npj.16.1.6710.3368/npj.16.1.67)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Fields, J.S., Owen, J.S., Stewart, R.D., Heitman, J.L. & Caron, J. 2020 Modeling water fluxes through containerized soilless substrates using HYDRUS Vadose Zone J. 19 e20031 https://doi.org/10.1002/vzj2.20031
+
+Fields,J.S. Owen,J.S. Stewart,R.D. Heitman,J.L. Caron,J. 2020Modeling water fluxes through containerized soilless substrates using HYDRUSVadose Zone J.19e20031https://doi.org/10.1002/vzj2.20031)| false
+
+- Export Citation
+- Search Google Scholar
+
+Food and Agriculture Organization of the United Nations 2017 The future of food and agriculture: Trends and challenges Food and Agriculture Organization of the United Nations Rome, Italy
+
+Food and Agriculture Organization of the United Nations2017The future of food and agriculture: Trends and challengesFood and Agriculture Organization of the United NationsRome, Italy)| false
+
+- Export Citation
+- Search Google Scholar
+
+Fulcher, A., LeBude, A.V., Owen, J.S., White, S.A. & Beeson, R.C. 2016 The next ten years: Strategic vision of water resources for nursery producers HortTechnology 26 121 132 https://doi.org/10.21273/HORTTECH.26.2.121
+
+Fulcher,A. LeBude,A.V. Owen,J.S. White,S.A. Beeson,R.C. 2016The next ten years: Strategic vision of water resources for nursery producersHortTechnology26121132https://doi.org/10.21273/HORTTECH.26.2.12110.21273/HORTTECH.26.2.121)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Halperin, O., Gebremedhin, A., Wallach, R. & Moshelion, M. 2017 High-throughput physiological phenotyping and screening system for the characterization of plant–environment interactions Plant J. 89 839 850 https://doi.org/10.1111/tpj.13425
+
+Halperin,O. Gebremedhin,A. Wallach,R. Moshelion,M. 2017High-throughput physiological phenotyping and screening system for the characterization of plant–environment interactionsPlant J.89839850https://doi.org/10.1111/tpj.1342510.1111/tpj.13425)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Hunt, D.S. & McDonald, J. 2015 Automating irrigation scheduling in production nurseries using a weight-based irrigation controller Acta Hort. 1104 49 56 https://doi.org/10.17660/ActaHortic.2015.1104.8
+
+Hunt,D.S. McDonald,J. 2015Automating irrigation scheduling in production nurseries using a weight-based irrigation controllerActa Hort.11044956https://doi.org/10.17660/ActaHortic.2015.1104.8)| false
+
+- Export Citation
+- Search Google Scholar
+
+Johnson, R.S., Williams, L.E., Ayars, J.E. & Trout, T.J. 2005 Weighing lysimeters aid study of water relations in tree and vine crops Calif. Agr. 59 2 133 136
+
+Johnson,R.S. Williams,L.E. Ayars,J.E. Trout,T.J. 2005Weighing lysimeters aid study of water relations in tree and vine cropsCalif. Agr.59213313610.3733/ca.v059n02p133)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Lichtenberg, E., Majsztrik, J. & Saavoss, M. 2013 Profitability of sensor-based irrigation in greenhouse and nursery crops HortTechnology 23 770 774 https://doi.org/10.21273/HORTTECH.23.6.770
+
+Lichtenberg,E. Majsztrik,J. Saavoss,M. 2013Profitability of sensor-based irrigation in greenhouse and nursery cropsHortTechnology23770774https://doi.org/10.21273/HORTTECH.23.6.77010.21273/HORTTECH.23.6.770)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Misra, R.K., Padhi, J. & Payero, J.O. 2011 A calibration procedure for load cells to improve accuracy of mini-lysimeters in monitoring evapotranspiration J. Hydrol. 406 113 118 https://doi.org/10.1016/j.jhydrol.2011.06.009
+
+Misra,R.K. Padhi,J. Payero,J.O. 2011A calibration procedure for load cells to improve accuracy of mini-lysimeters in monitoring evapotranspirationJ. Hydrol.406113118https://doi.org/10.1016/j.jhydrol.2011.06.00910.1016/j.jhydrol.2011.06.009)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Nicolás-Cuevas, J.A., Parras-Burgos, D., Soler-Méndez, M., Ruiz-Canales, A. & Molina-Martínez, J.M. 2020 Removable weighing lysimeter for use in horticultural crops Appl. Sci. 10 4865 https://doi.org/10.3390/app10144865
+
+Nicolás-Cuevas,J.A. Parras-Burgos,D. Soler-Méndez,M. Ruiz-Canales,A. Molina-Martínez,J.M. 2020Removable weighing lysimeter for use in horticultural cropsAppl. Sci.104865https://doi.org/10.3390/app1014486510.3390/app10144865)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Nikolaou, G., Neocleous, D. & Constantinos, N.K. 2018 Modelling transpiration of soilless greenhouse cucumber and its relationship with leaf temperature in a Mediterranean climate Emir. J. Food Agr. 29 911 920 https://doi.org/10.9755/ejfa.2017.v29.i12.1561
+
+Nikolaou,G. Neocleous,D. Constantinos,N.K. 2018Modelling transpiration of soilless greenhouse cucumber and its relationship with leaf temperature in a Mediterranean climateEmir. J. Food Agr.29911920https://doi.org/10.9755/ejfa.2017.v29.i12.1561)| false
+
+- Export Citation
+- Search Google Scholar
+
+O’Meara, L., van Iersel, M.W. & Chappell, M.R. 2013 Modeling daily water use of Hydrangea macrophylla and Gardenia jasminoides as affected by environmental conditions HortScience 48 1040 1046 https://doi.org/10.21273/HORTSCI.48.8.1040
+
+O’Meara,L. van Iersel,M.W. Chappell,M.R. 2013Modeling daily water use of Hydrangea macrophylla and Gardenia jasminoides as affected by environmental conditionsHortScience4810401046https://doi.org/10.21273/HORTSCI.48.8.104010.21273/HORTSCI.48.8.1040)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Panda, R.K., Patra, S. & Halder, D. 2014 Low cost PVC hydraulic weighing lysimeter for measurement of crop evapotranspiration Acta Hort. 1015 317 324 https://doi.org/10.17660/ActaHortic.2014.1015.34
+
+Panda,R.K. Patra,S. Halder,D. 2014Low cost PVC hydraulic weighing lysimeter for measurement of crop evapotranspirationActa Hort.1015317324https://doi.org/10.17660/ActaHortic.2014.1015.34)| false
+
+- Export Citation
+- Search Google Scholar
+
+Prehn, A.E., Owen, J.S., Warren, S.L., Bilderback, T.E. & Albano, J.P. 2010 Comparison of water management in container-grown nursery crops using leaching fraction or weight-based on demand irrigation control J. Environ. Hort. 2 117 123
+
+Prehn,A.E. Owen,J.S. Warren,S.L. Bilderback,T.E. Albano,J.P. 2010Comparison of water management in container-grown nursery crops using leaching fraction or weight-based on demand irrigation controlJ. Environ. Hort.2117123)| false
+
+- Export Citation
+- Search Google Scholar
+
+Raphael, O.D., Ogedengbe, K., Fasinmirin, J.T., Okunade, D., Akande, I. & Gbadamosi, A. 2018 Growth-stage-specific crop coefficient and consumptive use of Capsicum chinense using hydraulic weighing lysimeter Agr. Water Mgt. 203 179 185 https://doi.org/10.1016/j.agwat.2018.03.011
+
+Raphael,O.D. Ogedengbe,K. Fasinmirin,J.T. Okunade,D. Akande,I. Gbadamosi,A. 2018Growth-stage-specific crop coefficient and consumptive use of Capsicum chinense using hydraulic weighing lysimeterAgr. Water Mgt.203179185https://doi.org/10.1016/j.agwat.2018.03.01110.1016/j.agwat.2018.03.011)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Ruiz-Peñalver, L., Vera-Repullo, J.A., Jiménez-Buendía, M., Guzmán, I. & Molina-Martínez, J.M. 2015 Development of an innovative low cost weighing lysimeter for potted plants: Application in lysimetric stations Agr. Water Mgt. 151 103 113 https://doi.org/10.1016/j.agwat.2014.09.020
+
+Ruiz-Peñalver,L. Vera-Repullo,J.A. Jiménez-Buendía,M. Guzmán,I. Molina-Martínez,J.M. 2015Development of an innovative low cost weighing lysimeter for potted plants: Application in lysimetric stationsAgr. Water Mgt.151103113https://doi.org/10.1016/j.agwat.2014.09.02010.1016/j.agwat.2014.09.020)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Shelford, T.J., Lau, A.K. & Chieng, S.T. 2004 Comparison of a new plant-based irrigation control method with light-based irrigation control for greenhouse tomato production Can. Biosys. Eng. 46 1.1 1.6
+
+Shelford,T.J. Lau,A.K. Chieng,S.T. 2004Comparison of a new plant-based irrigation control method with light-based irrigation control for greenhouse tomato productionCan. Biosys. Eng.461.11.6)| false
+
+- Export Citation
+- Search Google Scholar
+
+Shin, J.H. & Son, J.E. 2015 Development of a real-time irrigation control system considering transpiration, substrate electrical conductivity, and drainage rate of nutrient solutions in soilless culture of paprika (Capsicum annuum L.) Eur. J. Hort. Sci. 80 271 279 https://doi.org/10.17660/eJHS.2015/80.6.2
+
+Shin,J.H. Son,J.E. 2015Development of a real-time irrigation control system considering transpiration, substrate electrical conductivity, and drainage rate of nutrient solutions in soilless culture of paprika (Capsicum annuum L.)Eur. J. Hort. Sci.80271279https://doi.org/10.17660/eJHS.2015/80.6.210.17660/eJHS.2015/80.6.2)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Stott, L.V., Black, B. & Bugbee, B. 2019 Differences in drought tolerance among Gisela® cherry rootstocks determined using automated weighing lysimeters HortScience 54 1847 1852 https://doi.org/10.21273/HORTSCI14267-19
+
+Stott,L.V. Black,B. Bugbee,B. 2019Differences in drought tolerance among Gisela® cherry rootstocks determined using automated weighing lysimetersHortScience5418471852https://doi.org/10.21273/HORTSCI14267-1910.21273/HORTSCI14267-19)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Treder, J., Treder, W. & Klamkowski, K. 2017 Determination of irrigation requirements and crop coefficients using weighing lysimeters in perennial plants Infrastructure Ecol. Rural Areas 3 1213 1228 https://doi.org/10.14597/infraeco.2017.3.2.093
+
+Treder,J. Treder,W. Klamkowski,K. 2017Determination of irrigation requirements and crop coefficients using weighing lysimeters in perennial plantsInfrastructure Ecol. Rural Areas312131228https://doi.org/10.14597/infraeco.2017.3.2.093)| false
+
+- Export Citation
+- Search Google Scholar
+
+Tripler, E., Shani, U., Ben-Gal, A. & Mualem, Y. 2012 Apparent steady state conditions in high resolution weighing–drainage lysimeters containing date palms grown under different salinities Agr. Water Mgt. 107 66 73 https://doi.org/10.1016/j.agwat.2012.01.010
+
+Tripler,E. Shani,U. Ben-Gal,A. Mualem,Y. 2012Apparent steady state conditions in high resolution weighing–drainage lysimeters containing date palms grown under different salinitiesAgr. Water Mgt.1076673https://doi.org/10.1016/j.agwat.2012.01.01010.1016/j.agwat.2012.01.010)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+van Iersel, M.W., Chappell, M. & Lea-Cox, J.D. 2013 Sensors for improved efficiency of irrigation in greenhouse and nursery production HortTechnology 23 735 746 https://doi.org/10.21273/HORTTECH.23.6.735
+
+van Iersel,M.W. Chappell,M. Lea-Cox,J.D. 2013Sensors for improved efficiency of irrigation in greenhouse and nursery productionHortTechnology23735746https://doi.org/10.21273/HORTTECH.23.6.73510.21273/HORTTECH.23.6.735)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Vera-Repullo, J.A., Ruiz-Peñalver, L., Jiménez-Buendía, M., Rosillo, J.J. & Molina-Martínez, J.M. 2015 Software for the automatic control of irrigation using weighing-drainage lysimeters Agr. Water Mgt. 151 4 12 https://doi.org/10.1016/j.agwat.2014.10.021
+
+Vera-Repullo,J.A. Ruiz-Peñalver,L. Jiménez-Buendía,M. Rosillo,J.J. Molina-Martínez,J.M. 2015Software for the automatic control of irrigation using weighing-drainage lysimetersAgr. Water Mgt.151412https://doi.org/10.1016/j.agwat.2014.10.02110.1016/j.agwat.2014.10.021)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Wheeler, W., Wytsalucy, R., Black, B., Cardon, G. & Bugbee, B. 2019 Drought tolerance of Navajo and Lovell peach trees: Precision water stress using automated weighing lysimeters HortScience 54 799 803 https://doi.org/10.21273/HORTSCI13806-18
+
+Wheeler,W. Wytsalucy,R. Black,B. Cardon,G. Bugbee,B. 2019Drought tolerance of Navajo and Lovell peach trees: Precision water stress using automated weighing lysimetersHortScience54799803https://doi.org/10.21273/HORTSCI13806-1810.21273/HORTSCI13806-18)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Received: 16 Feb 2021
+
+Accepted: 28 Apr 2021
+
+Published online: 18 Oct 2021
+
+Published print: 01 Dec 2021
+
+Export Figures
+
+View in gallery
+
+Fig. 1.
+
+The photos show examples of field-scale precision weighing lysimeters. The large white cubes (left) are inner and outer steel tanks for the lysimeters: 3.25 ft wide × 5.0 ft long × 5.5 ft deep. These were installed under rows of trailing blackberry (right) at Oregon State University, North Willamette Research and Extension Center, Aurora, OR. 1 ft = 0.3048 m. Photos courtesy of D. Bryla.
+
+View in gallery
+
+Fig. 2.
+
+An example of a mini-lysimeter assembly and load cell configuration with a bending-beam single-point load cell fastened between two plates. A container can be placed directly in the center of the top platform so the change in weight of the container reflects a direct measure of container evapotranspiration, assuming all other components of the water balance are known.
+
+View in gallery
+
+Fig. 3.
+
+An array of mini-lysimeters, with each stacked pair measuring 30 1 ft = 0.3048 m. 10 cm. Nursery-trade 1-gal nursery pots [volume, 0.71 gal (2.688 L)] are used in a “dry-down” experiment in which groups of pot weights are averaged to control overhead irrigation in particular zones at specific thresholds. 1 cm = 0.3937 inch.
+
+- Close
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 1.
+
+The photos show examples of field-scale precision weighing lysimeters. The large white cubes (left) are inner and outer steel tanks for the lysimeters: 3.25 ft wide × 5.0 ft long × 5.5 ft deep. These were installed under rows of trailing blackberry (right) at Oregon State University, North Willamette Research and Extension Center, Aurora, OR. 1 ft = 0.3048 m. Photos courtesy of D. Bryla.
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 2.
+
+An example of a mini-lysimeter assembly and load cell configuration with a bending-beam single-point load cell fastened between two plates. A container can be placed directly in the center of the top platform so the change in weight of the container reflects a direct measure of container evapotranspiration, assuming all other components of the water balance are known.
+
+- Download Powerpoint Slide --
+- View raw image
+
+-- Fig. 3.
+
+An array of mini-lysimeters, with each stacked pair measuring 30 1 ft = 0.3048 m. 10 cm. Nursery-trade 1-gal nursery pots [volume, 0.71 gal (2.688 L)] are used in a “dry-down” experiment in which groups of pot weights are averaged to control overhead irrigation in particular zones at specific thresholds. 1 cm = 0.3937 inch.
+
+Export References
+
+.ris
+
+ProCite
+
+RefWorks
+
+Reference Manager
+
+.bib
+
+BibTeX
+
+Zotero
+
+.enw
+
+EndNote
+
+Allen, R.G., Pereira, L.S., Howell, T.A. & Jensen, M.E. 2011 Evapotranspiration information reporting: Factors governing measurement accuracy Agr. Water Mgt. 98 899 920 https://doi.org/10.1016/j.agwat.2010.12.015
+
+Allen,R.G. Pereira,L.S. Howell,T.A. Jensen,M.E. 2011Evapotranspiration information reporting: Factors governing measurement accuracyAgr. Water Mgt.98899920https://doi.org/10.1016/j.agwat.2010.12.01510.1016/j.agwat.2010.12.015)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Allen, R.G., Pereira, L.S., Raes, D. & Smith, M. 1998 FAO irrigation drainage. Paper no. 56 Food and Agriculture Organization of the United Nations Rome, Italy
+
+Allen,R.G. Pereira,L.S. Raes,D. Smith,M. 1998FAO irrigation drainage. Paper no. 56Food and Agriculture Organization of the United NationsRome, Italy)| false
+
+- Export Citation
+- Search Google Scholar
+
+Beeson, R.C. 2006 Relationship of plant growth and actual evapotranspiration to irrigation frequency based on management allowed deficits for container nursery stock J. Amer. Soc. Hort. Sci. 131 140 148 https://doi.org/10.21273/JASHS.131.1.140
+
+Beeson,R.C. 2006Relationship of plant growth and actual evapotranspiration to irrigation frequency based on management allowed deficits for container nursery stockJ. Amer. Soc. Hort. Sci.131140148https://doi.org/10.21273/JASHS.131.1.14010.21273/JASHS.131.1.140)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2007 Determining plant-available water of woody ornamentals in containers in situ during production HortScience 42 1700 1704 https://doi.org/10.21273/HORTSCI.42.7.1700
+
+Beeson,R.C. 2007Determining plant-available water of woody ornamentals in containers in situ during productionHortScience4217001704https://doi.org/10.21273/HORTSCI.42.7.170010.21273/HORTSCI.42.7.1700)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2010 Response of evapotranspiration of Viburnum odoratissimum to canopy closure and the implications for water conservation during production and in landscapes HortScience 45 359 364 https://doi.org/10.21273/HORTSCI.45.3.359
+
+Beeson,R.C. 2010Response of evapotranspiration of Viburnum odoratissimum to canopy closure and the implications for water conservation during production and in landscapesHortScience45359364https://doi.org/10.21273/HORTSCI.45.3.35910.21273/HORTSCI.45.3.359)| false
+
+- Export Citation
+- Search Google Scholar
+- Crossref
+
+Beeson, R.C. 2011 Weighing lysimeter systems for quantifying water use and studies of controlled water stress for crops grown in low bulk density substrates Agr. Water Mgt. 98 967 976 https://doi.org/10.1016/j.agwat.2011.01.005
+
+Beeson,R.C. 2011Weighing lysi

@@ -1,0 +1,880 @@
+# TIME-DOMAIN AND FREQUENCY-DOMAIN REFLECTOMETRY TYPE SOIL MOISTURE SENSOR PERFORMANCE AND SOIL TEMPERATURE EFFECTS IN FINE- AND COARSE-TEXTURED SOILS
+URL: https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1669&context=biosysengfacpub
+Author: Y. Zhu, S. Irmak, A. J. Jhala, M. C. Vuran, and A. Diotto
+
+University of Nebraska - Lincoln DigitalCommons@University of Nebraska - Lincoln
+
+Biological Systems Engineering: Papers and Publications Biological Systems Engineering
+
+2019
+
+TIME-DOM TIME-DOMAIN AND FREQUENCY AIN AND FREQUENCY-DOMAIN REFLEC AIN REFLECTOMETRY 
+TYPE SOIL MOISTURE SENSOR PERFORMANCE AND SOIL 
+TEMPERATURE EFFECTS IN FINE- AND COARSE-TEXTURED 
+SOILS 
+Y. Zhu 
+S. Irmak 
+A. J. Jhala 
+M. C. Vuran 
+A. Diotto 
+Follow this and additional works at: https://digitalcommons.unl.edu/biosysengfacpub 
+Part of the Bioresource and Agricultural Engineering Commons, Environmental Engineering Commons, 
+and the Other Civil and Environmental Engineering Commons 
+This Article is brought to you for free and open access by the Biological Systems Engineering at 
+DigitalCommons@University of Nebraska - Lincoln. It has been accepted for inclusion in Biological Systems 
+Engineering: Papers and Publications by an authorized administrator of DigitalCommons@University of Nebraska - 
+Lincoln. 
+
+Applied Engineering in Agriculture Vol. 35(2): 117-134 © 2019 American Society of Agricultural and Biological Engineers ISSN 0883-8542 https://doi.org/10.13031/aea.12908 117
+
+TIME-DOMAIN AND FREQUENCY-DOMAIN 
+REFLECTOMETRY TYPE SOIL MOISTURE SENSOR 
+PERFORMANCE AND SOIL TEMPERATURE EFFECTS 
+IN FINE- AND COARSE-TEXTURED SOILS 
+Y. Zhu, S. Irmak, A.J. Jhala, M.C. Vuran, A. Diotto 
+
+ABSTRACT. The performances of six time-domain reflectometry (TDR) and frequency-domain reflectometry (FDR) type soil moisture sensors were investigated for measuring volumetric soil-water content (v) in two different soil types. Soil specific calibration equations were developed for each sensor using calibrated neutron probe-measured v. Sensors were also investigated for their performance response in measuring v to changes in soil temperature. The performance of all sensors was significantly different (P<0.05) than the neutron probe-measured v, with the same sensor also exhibiting variation between soils. In the silt loam soil, the 5TE sensor had the lowest root mean squared error (RMSE) of 0.041 m 3/m 3, indicating the best performance among all sensors investigated. The performance ranking of the other sensors from high performance to low was: TDR300 (High Clay Mode), CS616 (H) and 10HS, SM150, TDR300 (Standard Mode), and CS616 (V) (H: horizontal installation and V: vertical installation). In the loamy sand, the CS616 (H) performed best with an RMSE of 0.014 m 3/m 3 and the performance ranking of other sensors was: 5TE, CS616 (V), TDR300 (S), SM150, and 10HS. When v was near or above field capacity, the performance error of most sensors increased. Most sensors exhibited a linear response to increase in soil temperature. Most sensors exhibited substantial sensitivity to changes in soil temperature and the v response of the same sensor to high vs. normal soil temperatures differed significantly between the soils. All sensors underestimated v in high temperature range in both soils. The ranking order of the magnitude of change in v in response to 1°C increase in soil temperature (from the lowest to the greatest impact of soil temperature on sensor performance) in silt loam soil was: SM150, 5TE, TDR300 (S), 10HS, CS620, CS616 (H), and CS616 (V). The ranking order from lower to higher sensitivity to soil temperature changes in loamy sand was: 10HS, CS616 (H), 5TE, CS616 (V), SM150, and TDR300 (S). When the data from all sensors and soils are pooled, the overall average of change in v for a 1°C increase in soil temperature was 0.21 m 3/m 3 in silt loam soil and -0.052 m 3/m 3 in loamy sand. When all TDR- and FDR-type sensors were pooled separately for both soils, the average change in v for a 1°C increase in soil temperature for the TDR- and FDR-type sensors was 0.1918 and -0.0273 m 3/m 3, respectively, indicating that overall TDR type sensors are more sensitive to soil temperature changes than FDR-type sensors when measuring v. Keywords. Capacitance, Frequency-domain reflectometry, Soil moisture, Time-domain reflectometry.
+
+ffective irrigation scheduling requires understanding of the dynamics of soil-water storage in the plant root-zone and soil-water availability and use by plants, which relies on the accurate measurement of soil moisture. Methods used for quantifying soil-water include gravimetric method, time domain reflectometry, ground penetrating radar, capacitance, radar scatterometry or active or passive microwaves, electromagnetic induction, neutron thermalization, nuclear magnetic resonance, gamma ray attenuation, resistive sensors, tensiometry, hygrometric techniques, remote sensing, and optical methods. The performance of each method can vary with the soil textural, chemical, and physical properties, soil temperature, and soil moisture range in which they are operated (Irmak and Irmak, 2005). Over the past few decades, growers and their advisors in the United States and in other areas of the world
+
+Submitted for review in April 2018 as manuscript number ITSC 12908; approved for publication by the Information Technology, Sensors, & Control Systems Community of ASABE in January 2019. This work was conducted as a part of first author’s Master’s study while a graduate student in the Irmak Research Laboratory’s research program at the University of Nebraska-Lincoln under the supervision of Dr. Suat Irmak. The mention of the trade names or commercial products is for the information of the readers and does not constitute an endorsement or recommendation for use by the authors or their institutions. The authors are Yan Zhu, former Graduate Student in the Irmak Research Laboratory at the University of Nebraska-Lincoln (UNL); Suat Irmak, Distinguished Professor, UNL; Amit J. Jhala, Assistant Professor, Department of Agronomy and Horticulture, UNL; Mehmet C. Vuran, Associate Professor, Department of Computer Science and Engineering, UNL; Adriano Diotto, former Postdoctoral Research Associate in the Irmak Research Laboratory at UNL. Corresponding author: Suat Irmak, University of Nebraska-Lincoln, 239 L.W. Chase Hall, Lincoln, NE 68583-0726; phone: 402-472-4865; e-mail: sirmak2@unl.edu.
+
+E
+
+probe had the least accurate results and overestimated in all ranges of v. SOIL TEMPERATURE EFFECT ON SENSOR PERFORMANCE Many of the soil moisture sensing technologies measure v indirectly by using dielectric properties, electrical resistance, amount of hydrogen, or the reflectance properties of the soil, all of which are influenced, by varying degrees, by the amount of water in the soil. The soil dielectric property [which is the basis for FDR and TDR-based sensors (Topp et al., 1980; Fellner-Feldegg, 1969; Davis and Chudobiak, 1975; Dalton et al., 1984; Dalton, 1992)] measurements can be influenced by environmental factors other than water content (Gong et al., 2003). It has been shown that the soil temperature variation can affect soil dielectric properties (Pepin et al., 1995; Wraith and Or, 1999), which may influence the performance of TDR or FDR-type sensors. Thus, investigating the effect(s) of soil temperature on sensor performance is critical to identify sensor performance-influencing factors and their magnitudes, which can be used to enhance sensor design, engineering, circuits, etc. and provide guidance in terms of a sensor’s operational limits under certain conditions. Furthermore, since different soil moisture sensors have different engineering designs, circuits, and technology that handle soil temperature and/or soil thermal conductivity vs. dielectric properties and v relationships differently, different soil moisture sensors may be influenced differently in measuring v of the same soil medium. Very limited number of studies investigated the soil temperature effect(s) on different soil properties that, in turn, influence sensor response to changes in v through field and laboratory research and modeling (Or and Wraith, 1999; Baumhardt et al., 2000; Western and Seyfried, 2005;; Saito et al., 2009). Pepin et al. (1995) investigated the TDR measurement errors of the apparent dielectric constant of distilled water and different soils (sand, loam, and peat) associated with soil temperature variations. In all cases, they found that the apparent dielectric constant decreased with increasing temperatures. The temperature dependence of the dielectric constant of water in a soil matrix was lower than that of bulk water, which was more pronounced for fine textured and organic soils than for loamy soil. They also observed that with higher v in the same soil, the temperature effect on the dielectric constant was more pronounced. In examining the interactions between soil surface area, v, and soil temperature, Wraith and Or (1999) found that finer soils and/or soils with lower v favored an increase in bulk dielectric constant with increasing temperature, and that coarse-textured soils and/or soils with high v favored a decrease in bulk dielectric constant under the same temperature conditions. This observation can be explained through the competing effects of temperature on bulk dielectric constant of soil-water. The dielectric constant of bulk soil-water decreases with increased soil temperature, while that of bound water is presumed to increase with temperature. Hence, the relative proportions of bulk vs. bound water controls the aggregated temperature response for a given combination of soil and soil-water.
+
+| Jabro et al., 2017; Kargas et al., 2019). Vaz et al. (2013) | |
+| --- | --- |
+| evaluated eight commercially | available electromagnetic |
+| water content sensors | (TDR100, CS616, Theta Probe, |
+| Hydra Probe, SM300, Wet2, 5TE, 10HS) in soils, ranging | |
+| from sand to clay, including an organic soil. They observed | |
+| that the factory-supplied | calibration relationships for |
+| groups of mineral and organic soils in general performed | |
+| well, but also substantial inconsistences were identified. | |
+| Soil-specific calibrations resulted in accuracies of 0.015 m | 3 |
+| m -3 for 10HS, SM300, and Theta Probe, while they found | |
+| much lower accuracies of about 0.025 m | 3 m -3 for TDR100, |
+| CS616, Wet2, 5TE, and the Hydra Probe. Evett and Steiner | |
+
+have been increasingly advised to take advantage of emerging technologies based on soil moisture sensing to help them determine the appropriate timing and amount of irrigation (Irmak et al., 2010). It is critical to deploy properly calibrated soil moisture sensors in practice. Although sensors may be tested by manufacturers in laboratory settings before they are released to the market, in many cases the effectiveness of such tests is limited by specific laboratory configurations and soil types as well as calibration quality and/or procedures. Sensors may differ in performance under conditions specific to different local measurement locations due to a number of environmental factors. For example, clay content, soil temperature, texture, salinity, air gap between the soil and the sensor, porosity, and bulk density can exert different levels of influence on the sensor performance (Annan, 1977; Knight, 1992; Robinson and Dean, 1993; White et al., 1994; Paltineanu and Starr, 1997; Wraith and Or, 1999; Gong et al., 2003; Irmak and Irmak, 2005). Numerous sensor performance and performance influencing factors experiments have been conducted under laboratory and field conditions (Leib et al., 2003; Plauborg et al., 2005; Chandler et al., 2004; Ojo et al., 2014, 2015; Miller et al., 2014; Soulis et al., 2015; Visconti et al., 2014; (1995) determined the relative precision of two brands of neutron scattering gauges (three gauges of each) and a brand of capacitance sensors (four sensors) in a field calibration under loamy fine sand and sandy clay loam soils. Both brands of neutron scattering gauges were calibrated against volumetric soil-water content (v) with coefficients of determination (R 2) ranging from 0.97 to 0.99 and RMSE less than 0.012 m 3/m 3. Calibration for the capacitance probes resulted in R 2 ranging from 0.68 to 0.71 and higher RMSE of 0.036 m 3/m 3. These results were reproducible among four capacitance sensors. They concluded that the capacitance probe had limited precision under their research conditions, while more accurate results corroborated with neutron scattering gauges illustrated the effectiveness of this technique for calibrating other sensors. Irmak and Irmak (2005) calibrated and evaluated frequency-domain reflectometry (FDR), capacitance and pseudo-transit time (PTT)-based probes in four coarse textured soils in large lysimeters and concluded that CS615-FDR-measured v values were closest to those measured by gravimetric soil sampling. The TRIME-PTT probe estimates were significantly (P<0.05) different than the measured values for all soils. The PR1 capacitance type
+
+Seyfried and Murdock (2001) suspended six water content reflectometers (WCR) simultaneously in air and subjected them to temperature changes from -5C to 45C to investigate the response of the sensor electronics to temperature changes independent of potential soil medium effects. Temperature had a minor effect on the sensor response in air. However, when the sensors are installed in the soil, the sensor response was significantly affected by the temperature and this effect increased in absolute value with the v. In addition, the effect of temperature on sensor response was significantly different for different soils tested. Persson and Berndtsson (1998) quantified temperature dependence of the apparent dielectric constant and electrical conductivity in wet soils by using an automated TDR system in sandy, clay, and organic soils. They confirmed the findings of Pepin et al. (1995) that change in apparent dielectric constant with temperature was lower in fine-textured soils and also found that a high concentration of electrolytes (high EC) in combination with fine-textured soils can lead to positive temperature dependence (i.e., v increases with increase in temperature). They also showed that the temperature effect on bulk electrical conductivity was independent of soil texture; and if high accuracy for v measurement is needed, the temperature dependence of electrical conductivity needs to be measured specifically. The aforementioned sensor performance studies indicate that the same soil moisture sensor can perform differently in different soil-water environments, which require calibration for local soil conditions to establish and/or enhance the accuracy of v measurements. Also, because soil moisture sensors are evolving rapidly with newer sensors or the same type of sensors that have improved or different engineering features continually being released to the market, scientific evaluations of sensors in different soil types are justified to provide information to the users that can be useful in practical applications. Even if most of the sensors can be categorized as TDR- or FDR-type sensors, the engineering design, circuitry, and other manufacturing features can change significantly from one sensor to another even under the same category. For example, two FDR-type sensors that are made by different manufacturers may perform differently and the known performance of one FDR-type sensor may not be applicable to another FDR type sensor that was designed and manufactured by a different company. This alone is an important justification to continue to evaluate soil moisture sensors under different soil conditions. Also, a single study may not be able to investigate all soil moisture sensors that are available in the market in all soil types. Thus, a collection of numerous studies that investigate and quantify the performance of various types of sensors in different soil textures can provide a unique database and information that can collectively form a rich source that can provide invaluable guidance and information to the users in practical applications. Furthermore, research projects that evaluate the performance of the same sensor with different installation angle or orientation in the soil are rare. Finally, the effect of soil temperature on different soil moisture sensors’ response can be considerably or significantly different for different soils, which justifies the need for investigating the response of different soil moisture sensors to soil temperature. The objectives of this research were to: (i) quantify the performance of various TDR- and FDR type soil moisture sensors in two different soils with substantially different soil properties (saturated hydraulic conductivity, particle size distribution, water holding capacity, etc.) and develop calibration parameters that can be used in similar soil textures, (ii) investigate/quantify the soil temperature influence on sensor performance in different v ranges in two soil types, and (iii) quantify the repeatability of the sensor performance. The null hypothesis of the research was that the sensor-measured and neutron probe-measured v values are not different and that soil temperature does not influence the sensor performance when measuring v.
+
+MATERIALS AND METHODS The sensors evaluated in this research were 5TE and 10HS soil moisture sensors from Decagon Devices, Inc. (Pullman, Wash.); SM150 from Delta-T Devices Ltd. (Cambridge, UK); CS616 Water Content Reflectometer from Campbell Scientific, Inc. (Logan, Utah); CS620 HydroSense Soil Water Measurement System from Campbell Scientific, Inc.; and Field Scout TM TDR300 from Spectrum Technolo gies, Inc. (Aurora, Ill.). Generally, all of these sensors can be classified into two categories as TDR (TDR300, CS620, and CS616) and FDR [5TE, 10HS, and SM150 (Delta-T Devices, 2013, 2014)], which essentially has the same operational principles as capacitance probes. The TDR300 sensor takes readings in two different modes based on the clay content of the soil. The user has two options: (i) if the soil medium does not have high clay content (i.e., <27%), then the TDR300 Standard Mode should be selected for the measurements; (ii) if the soil has more than 27% clay content, then the user should select TDR300 High Clay Mode. Both modes have internal calibration equations embedded into the TDR300 memory. In this research, the performance of the TDR300 sensor was measured for both modes. The performance of all sensors was evaluated against a calibrated neutron attenuation probe Troxler ® model 4302 Depth Moisture Gauge (Research Triangle Park, N.C.) in each soil. Some of the characteristics of soil moisture sensors evaluated are presented in table 1. In each soil lysimeter, only one sensor of each sensor type was used for time-series data collection, which results in a single-domain data collection (e.g., no replication of a given sensor type), which could present a shortcoming in statistical analyses. However, this is a common process in these types of experiments and it is a very difficult task to utilize multiple (three or more) sensors of the same type of sensors to generate time series data in the same soil from the multiple same type of sensors to analyze the replicated (multi-domain) v data and analyze the standard deviation. This is especially very difficult in laboratory experiments. Nevertheless, the time series data from a given type of sensor in different soil types can still provide invaluable and valid performance data. In this
+
+research, while only one sensor was used for a given sensor type, the wetting-drying cycle experiments were repeated twice to increase the amount of time series and repeated data measured using each type of sensor and to quantify and evaluate the repeatability of the measurements for each sensor. The v measurements from all sensors were taken on an hourly basis. The neutron probe measurements were taken manually on selected days. The sensor v outputs were correlated to the neutron probe-measured v on the days and times when the neutron probe measurements were taken. EXPERIMENTAL SETUP AND SOIL TYPES Two different soil (silt loam and loamy sand) taken from production fields near Clay Center and Central City, Nebraska, respectively, were used in the research. The loamy sand soil obtained from Central City is deep, moderately well-drained, and moderately permeable soil with 0-2% slope. The soil obtained from Clay Center is a Hastings silt loam, which is a well-drained upland soil (fine, montmorillo nitic, mesic Udic Argiustoll) with 0-1% slope. The pressure plate-measured field capacity and permanent wilting point values for silt loam soil are 0.34 and 0.125 m 3/m 3, respectively; and for loamy sand, the field capacity is 0.19 m 3/m 3 and the wilting point is 0.049 m 3/m 3. Some of the laboratory-measured chemical, physical, and hydraulic properties for both soils (from soil samples obtained from both soil lysimeters) are presented in table 2. The experimental setup and procedures used in this research were based on procedures presented in Irmak and Haman (2001) and Irmak and Irmak (2005). Soil drying cycle experiments were conducted in a greenhouse research facility. Two cylindrical poly lysimeters 1.6 m deep and 0.71 m in diameter were constructed and used (fig. 1). A drainage porous pipe in a circular shape was placed at the bottom of the lysimeters and connected to a drainage/outlet pipe to drain the excess soil water. The outlet pipe was fitted with a control valve for controlling drainage out of the lysimeter when/if needed. At the bottom of the lysimeters a 17.5 cm thick gravel layer was established above the porous pipe. Above the gravel, a 7.5 cm thick silica sand (play sand) layer was established. The gravel and sand layers at the lysimeter bed decreased the total water potential so that the soil-water would drain freely from the bottom of the soil to the drainage pipe (Irmak and Irmak, 2005). Soils obtained from the fields at Clay Center and Central City were added to each lysimeter in small increments in the same order that the soil layers were removed from the field and packed. A tamp was used to pack down the soil every 15 cm to ensure the bulk density of the lysimeter soil was close to that of the natural soil under field conditions. One aluminum neutron attenuation probe access tube was installed in the center of each lysimeter to measure v and used as the reference for other soil moisture sensors. SOIL MOISTURE SENSOR INSTALLATION AND MEASUREMENTS Soil moisture measurements were taken during two drying cycles for each soil. In addition to performance analyses and developing calibration equations, the primary objective for conducting two drying cycle experiments with each sensor and soil was to evaluate the repeatability of the sensor performance. Sensors were installed at 20-30 cm depth from the soil surface. All sensors were installed vertically, except for the CS616 sensors for which horizontal and vertical installations were made for a pair of CS616 sensors in each lysimeter and the performance of the vertical and horizontal installations were measured separately in each soil. Because of possible electromagnetic interference among the sensors, adequate distance between the sensors was
+
+Table 1. Soil Moisture Sensor Specifications. 
+Sensor 5TE ® 10HS ® SM150 ® TDR300 ® CS616 ® HydroSense ® (CS620) 
+PL [a] (cm) 5.0 10 5.0 3.75-20 30 20 
+Accuracy ±3% vol 
+(<10dS/m) 
+
+±3% vol (<10dS/m)
+
+±3% vol 
+NA [b] 
+±3% vol 
+(<2dS/m) 
+
+±2.5% vol (<0.5dS/m)
+
+±3% vol 
+(<2dS/m) 
+Resolution 0.08 m 3/m 3 0.08 m 3/m 3 NA 0.1 m 3/m 3 >0.1 m 3/m 3 1.0 m 3/m 3 
+ROI [c] (cm) 5.0 5.0 5.0 3.0 5.0 3.0 
+Datalogger EM50 EM50 DL6 NA CR10X NA 
+Capability Measures EC, 
+v, and 
+temperature 
+
+Minimal salinity and textural effects in most soils
+
+Good temperature 
+and salinity 
+stability 
+
+Portable, easy to change the length of rods
+
+High accuracy for 
+long-term 
+unattended 
+monitoring 
+
+Portable, handheld display
+
+[a] Probe length. 
+[b] NA: not available. 
+[c] Radius of influence. 
+
+Table 2. Measured chemical (ppm), physical, and hydraulic properties of experimental soils. N P K
+
+Ca 
+Soil Type pH (ppm) Mg Na Zn Fe Mn Cu CEC SAR 
+Silt loam 5.8 25.7 33 528 1950 321 45 2.5 64.8 12.4 0.5 19.0 0.83 
+Loamy sand 6.4 12.3 14 172 1140 206 57 0.7 32.7 3.7 0.4 8.1 1.09 
+Sand Clay Silt OMC [a] FC PWP θs ρb Comp. EC 
+Soil Type (%) (%) (%) (%) m 3/m 3 m 3/m 3 m 3/m 3 g·cm -3 kPa dS/m 
+Silt loam 31 17 52 3.2 0.34 0.13 0.49 1.35 0.90 0.35 
+Loamy sand 77 7.0 16 1.1 0.19 0.05 0.42 1.54 0.96 0.13 
+[a] OMC: organic matter content; FC: field capacity; PWP: permanent wilting point; θs: saturation point; ρb: bulk density; EC: electrical conductivity; 
+Comp.: Compaction. 
+
+maintained based on the sensing volume (area of influence) of each sensor. In the horizontal installation of the CS616 sensor, the sensor head remained outside of the lysimeter and only sensor rods were inserted into the lysimeter horizontally (Irmak and Irmak, 2005; Irmak and Haman, 2001). The CS616 sensor head does not have any parts that actually measure v as it only houses the electronics/circuits. Even though the lysimeters are not made of steel or aluminum and the lysimeter wall was 3 mm thick; the sensor rod that was inserted horizontally was protected with 3 mm thick rubber seals that were placed around the sensor rods where it was in contact with the lysimeter wall to prevent any potential for the sensor rods to be in contact/interference with the lysimeter wall as an additional precaution. After all of the sensors and the neutron probe access tubes were installed, a drip irrigation tube was installed on the soil surface in a cylindrical orientation that covered the soil surface to ensure uniform water application and soil wetting. The procedures for the two wetting-drying cycles were essentially the same. Soil lysimeters were wetted to their near-saturation points (49% vol for silt loam soil and 42% vol for loamy sand) and the wetting cycle was repeated two to three times for each soil to ensure uniform wetting before data collection began. The measurements with all sensors were taken as the soils in both lysimeters were naturally drying down to low moisture contents near permanent wilting points (13% vol for silt loam soil and 5% vol for loamy sand soil). Since the neutron probe was used as a reference for performance evaluations for all other soil moisture sensors, it is critical to obtain calibration curves for this method to assess the accuracy of the neutron probe itself. The calibration curves for the neutron probe that was used in this research were developed for both soils using a gravimetric method (figs. 2a and 2b). Figures 2a and 2b represent the gravimetric method determined volumetric soil-water content (Y-axis) and neutron-probe measured volumetric soil-water content (X axis) (factory calibration water content values). SOIL TEMPERATURE EFFECT ON SENSOR PERFORMANCE After completing the experiments (cycles) I and II for soil moisture sensor performance analysis, additional experiments were carried out to quantify the impact of soil temperature on soil moisture sensor performance. Eight soil temperature sensors (Model 200TS, Irrometer, Co., Riverside, Calif.), which consist of a precision thermistor with a high resolution (±0.2°C), encased in epoxy potting compound for direct burial applications, and a resistive device that have fast response to changes in temperature were installed vertically at the same depth as the soil moisture sensors in a circular pattern to continuously
+
+Figure 1. Schematic representation of the soil lysimeters and orientation of soil moisture sensors (left and upper right) and a top view of orientation of eight soil temperature sensors used in the research.
+
+monitor soil temperature as well as its spatial distribution in the soil in each lysimeter. The soil temperature sensor has dimensions of 1.2 cm in diameter and 5.7 cm in length with a maximum operating temperature of 150°C. The temperature sensors were connected to the Watermark Monitor datalogger (Model 900M, Irrometer, Co., Riverside, Calif.) to record the data on an hourly basis. To analyze the soil temperature effect on sensor performance, three heat lamps per lysimeter were installed on the soil surface. Heat lamps were installed approximately 20 cm above the soil surface to ensure that the sensor’s aboveground components were not directly heated and affected by the lamps. Furthermore, as an additional precaution, any aboveground sensor components were covered with aluminum foil to avoid any potential heat damage to the sensor components. Thus, during this process, only the soil medium was heated up to a specified temperature. v measurements were taken during the normal (around 24°C) and above normal (heating period during which the soil temperature increased from the normal value up to 46°C -47°C) temperature range. Increase in soil temperature vs. sensor-measured v response were measured and compared to the neutron probe-measured v, which is not impacted by soil temperature. The performance of each sensor in measuring v under high temperature conditions (temperatures above 24C during the heating period) was analyzed and comparisons were made with respect to their performances under normal temperature conditions (temperatures below 24°C, or when the soils are not being heated). STATISTICAL ANALYSES The sensor performance analyses in terms of accuracy in measuring v were conducted using the manufacturers’ factory calibration parameters. The soil-specific calibration equations and regression (calibration) parameters (slope and intercept) were measured for each sensor in both soils using the neutron probe-measured v data as the reference. The t-test, RMSE, and coefficient of determination (R 2) were used to evaluate sensor performance relative to neutron probe-measured v data. The null hypothesis was that the mean difference between the sensor-measured and neutron probe-measured v is zero (μ = 0). Any potential statistical significant differences between any sensor and the neutron probe-measured v data were identified at the 5% significance level. The RMSE was calculated as:   2
+
+1
+
+n i i i E M
+
+RMSE
+
+n
+
+    (1) where Mi is the reading from the sensors, Ei is the corresponding calibrated neutron probe v value, and n is the number of observations.
+
+RESULTS AND DISCUSSION TEMPORAL TRENDS IN SOIL WATER CONTENT Temporal trends and magnitudes of measured v by all sensors are presented in figures 3a and 3b. Large discrepancies were observed in sensor performance with respect to neutron probe measurements due to performance differences among the sensors, as well as differences in measurement radius (area of influence). During the first drying cycle in the silt loam soil (fig. 3a), the initial v readings from all sensors differed (some of them substantially) from the neutron probe-measured v they generally followed a decreasing trend as the soil-water evaporated. Also, large differences were observed between sensor-measured and neutron probe-measured v on the same day due to poor performance of some of the sensors. Some sensors exhibited increased v values after exhibiting gradually decreasing trends even through no water was added to the lysimeters after the drying cycle began and there was no upward water flux. This phenomenon could be attributed to the error (noise) of the individual sensors. The neutron probe-measured v was the lowest, ranging from 0.42 to 0.22 m 3/m 3. The CS616 sensor installed in a vertical orientation (CS616 V) had the highest v readings, ranging from 0.70 to 0.58 m 3/m 3. Depending on the soil-water status, the average measurement radius for the neutron probe is
+
+(a)
+
+(b) Figure 2. Calibration data and equations for the neutron attenuation gauge (probe) in silt loam soil (a) at Clay Center, Neb., and in a fine loamy sand soil (b) at Central City, Neb. RMSE: root mean squared error between gravimetric sampling-determined volumetric soil-water content (v) and neutron probe-measured v.
+
+neutron probe's radius of influence increases with drying about 16 cm, which surpasses the measurement radius of all soils due to less hydrogen (in water molecules) that collide other sensors. Thus, during the early stages of the experiment with the neutrons. In this case, the neutron probe averages when the soil was near-saturation, in both soils (figs. 3a and
+
+3b), readings from most of the sensors were much higher the v in a relatively larger radius (e.g., 20 cm), thus than neutron probe readings during the early stages of the producing lower readings, while the other sensors have experiment; however, at the following stage, when some of smaller measurement volume, and the soil in this volume the soil-water had evaporated and some of the soil water had was further from the soil surface and less effected by moved downward due to potential gradient, the overall v evaporation, resulting in higher readings by the other sensors. Nevertheless, most of the bounced neutrons from decreased at 20 to 30 cm depth, which resulted in the the hydrogen atoms in the soil-water molecules captured by extended measurement radius of the neutron probe. The
+
+0.70
+
+(a) Silt Loam
+
+0.65
+
+0.60 )
+
+3 /m
+
+0.55
+
+3 (m
+
+0.50 t n
+
+0.45 e t n
+
+0.40 o c
+
+0.30 w c
+
+0.20 m u
+
+0.15 l o
+
+SILT_5TE SILT_10HS SILT_SM150
+
+V
+
+0.10
+
+SILT_CS616V SILT_CS616H SILT_NEUTRON
+
+| | | 0.05 | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| | | SILT_CS620 | SILT_TDR300(S) | Silt_TDR300(H) | | | |
+| | | 0.00 | | | | | |
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+4
+
+4
+
+4
+
+4
+
+4
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+F
+
+F
+
+F
+
+F
+
+D
+
+J
+
+J
+
+J
+
+J
+
+J
+
+J
+
+J
+
+J
+
+1
+
+1
+
+7
+
+1
+
+3
+
+7
+
+4
+
+5
+
+0
+
+4
+
+7
+
+4
+
+8
+
+8
+
+3
+
+6
+
+7
+
+0
+
+3
+
+6
+
+0
+
+1
+
+7
+
+9
+
+4
+
+8
+
+3
+
+2
+
+6
+
+9
+
+0
+
+1
+
+3
+
+1
+
+2
+
+1
+
+1
+
+1
+
+2
+
+2
+
+1
+
+2
+
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+1
+
+2
+
+1
+
+2
+
+2
+
+3
+
+0.45
+
+SAND_5TE SAND_10HS SAND_SM150
+
+)
+
+SAND_CS616V SAND_CS616H SAND_NEUTRON
+
+0.40
+
+3 /m
+
+SAND_TDR300
+
+3 (m
+
+0.35 t n e
+
+V
+
+0.10
+
+(b) Loamy Sand
+
+0.05
+
+0.00
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+4
+
+4
+
+4
+
+4
+
+4
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+F
+
+F
+
+F
+
+F
+
+J
+
+D
+
+J
+
+J
+
+J
+
+J
+
+J
+
+J
+
+J
+
+1
+
+1
+
+7
+
+1
+
+3
+
+4
+
+7
+
+5
+
+0
+
+4
+
+4
+
+7
+
+8
+
+8
+
+3
+
+6
+
+7
+
+0
+
+3
+
+6
+
+0
+
+1
+
+7
+
+9
+
+4
+
+8
+
+3
+
+2
+
+6
+
+9
+
+0
+
+1
+
+3
+
+1
+
+2
+
+1
+
+1
+
+1
+
+2
+
+2
+
+1
+
+2
+
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+1
+
+2
+
+1
+
+2
+
+2
+
+3
+
+Figure 3. Temporal distribution of volumetric soil-water content (v) for two wetting-drying cycle experiments (cycle I and II) for all soil
+
+moisture sensors in the silt loam (a) and sandy loam (b) soils.
+
+the neutron probe should be within the 16 cm radius (or less) due to moist conditions, which makes the effective measurement volume of the neutron probe relatively closer to the other sensors’ measurement volume. Temporal distributions of v in the loamy sand are presented in figure 3b. The difference between figure 3a and 3b is that the readings from different sensors are closer to each other than those observed in the silt loam soil, although some large differences in sensor performance were still observed. The readings from the neutron probe were not the lowest, because the water holding capacity for loamy sand was not as high as that of silt loam. Thus, the water infiltrates in vertical direction more quickly in loamy sand than in silt loam, thus water is distributed uniformly in a short time and that the neutron probe readings would be closer to the readings by other sensors. SOIL MOISTURE SENSOR PERFORMANCE EXPERIMENT (CYCLE) I To more closely evaluate the sensor performance in different v ranges, soil-water range was divided into high and low v ranges in both soils in both cycles. The division point was the trigger point for irrigation (usually suggested at 35-45% of available water holding capacity), which were 21.5 m 3/m 3 for silt loam and 14.1 m 3/m 3 for loamy sand soil. To include enough data points to investigate the performance of sensors in the low v range in the silt loam, we adjusted the dividing point to a slightly higher value (26 m 3/m 3 for silt loam and 17 m 3/m 3 for loamy sand). These values were used only as examples and the proper management allowable depletion values in practical applications should be determined based on the soil and crop conditions in a given location. The sensor perfor mance results from all sensors in both soils in experiment (cycle) I are presented in figure 4 (a through n) and the performance statistics of each sensor in low and high v ranges are presented in table 3. Substantial variations in sensor performances were observed in both soils. The v readings from all sensors were significantly different (P < 0.05) than the neutron probe readings for both soils in all v ranges (table 3). The pooled data RMSE ranged from 0.048 m 3/m 3 for 5TE to 0.287 m 3/m 3 for CS616 (V) in the silt loam soil; while they ranged from 0.013 m 3/m 3 for
+
+CS616 (H) to 0.056 m 3/m 3 for 10HS in the sandy loam soil. In the low v range in the silt loam soil, although the performance of the 5TE sensor was strong with an RMSE of 0.071 m 3/m 3, three other sensors [10HS, CS616 (H) and TDR300 (High Clay)] exhibited better performance and 10HS had the best performance. Based on the pooled data RMSE, the 5TE performed the best in the silt loam soil in experiment I. In the loamy sand, CS616 (H) had the best performance in both low and high v ranges and the 5TE had the second-best performance among all sensors. All sensors (except 10HS) performed better in loamy sand than in silt loam based on the RMSE and R 2 values. SOIL MOISTURE SENSOR PERFORMANCE EXPERIMENT (CYCLE) II Sensor performance results from all sensors in both soils in experiment (cycle) II are presented in figure 4 (a through n) and the performance statistics are presented in table 4. When considering the pooled t-test values, the overall performance of all sensors was significantly different (P<0.05) from the neutron probe measurements. When comparing RMSE values in table 4 with those observed from experiment I, all sensors had better performances in experiment II. In the silt loam and high v conditions, the CS616 (H) sensor had the lowest RMSE and the CS620 sensor had the highest value. In silt loam soil and low v range, the performance of the CS616 (H) sensor was also the best. In contrast, the overall performance of 5TE was the best in silt loam in experiment I. In the loamy sand, CS616 (H) had the best performance in the high v range and the CS616 (V) sensor had the best performance in the low v range. Overall, CS616 (V) performed the best in the loamy sand; however, in experiment I, CS616 (H) had the best performance. Overall, in experiment II, SM150, 5TE, and CS616 (H) performed better in silt loam soil based on the pooled RMSE values while the rest of the sensors performed better in the loamy sand. POOLED DATA FROM EXPERIMENTS I AND II Sensor performance results of all sensors in both soils based on pooled data from experiments (cycles) I and II are presented in figure 4 (a through n) and the performance statistics are presented in table 5. The pooled RMSE values for all sensors ranged from 0.041 m 3/m 3 for 5TE to Table 3. Performance statistics of all sensors for experiment (cycle) I in both soils. [a]
+
+| | | | | | | | | | | t-test t(0.025,n-1) | | | | | | | | | | RMSE (m | | 3/m | 3) | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sensor | | | Soil | | | | HWC | [1] | | | LWC | [2] | | | | Pooled | | | HWC | | LWC | | Pooled | | | R | 2 | |
+| SM150 | | | Silt loam | | | 14.33(2.179) | | | | | 6.96(2.306) | | | | 13.83(2.08) | | | | 0.195 | | 0.152 | | | 0.179 | | 0.59 | | |
+| | | Loamy sand | | | | | 6.2(2.12) | | | | 12.1(2.447) | | | | 9.04(2.069) | | | | 0.035 | | 0.041 | | | 0.037 | | 0.79 | | |
+| 5TE | | | Silt loam | | | 5.64(2.145) | | | | | 8.56(2.306) | | | | 6.64(2.069) | | | | 0.026 | | 0.071 | | | 0.048 | | 0.61 | | |
+| | | Loamy sand | | | | | 6.3(2.11) | | | | 18.4(2.447) | | | | 7.77(2.064) | | | | 0.012 | | 0.025 | | | 0.017 | | 0.98 | | |
+| 10HS | | | Silt loam | | | 6.36(2.145) | | | | | 2.98(2.306) | | | | 6.45(2.069) | | | | 0.055 | | 0.065 | | | 0.059 | | 0.82 | | |
+| | | Loamy sand | | | | | 4.04(2.11) | | | | 8.94(2.447) | | | | 5.46(2.064) | | | | 0.061 | | 0.040 | | | 0.056 | | 0.89 | | |
+| CS616 (V) | | | Silt loam | | | | 46(2.145) | | | | 6.42(2.306) | | | | 17.92(2.069) | | | | 0.286 | | 0.288 | | | 0.287 | | 0.49 | | |
+| | | Loamy sand | | | | | 27.5(2.11) | | | | 2.25(2.447) | | | | 10.68(2.064) | | | | 0.039 | | 0.046 | | | 0.044 | | 0.90 | | |
+| CS616 (H) | | | Silt loam | | | 11.99(2.145) | | | | | 5.12(2.306) | | | | 10.9(2.069) | | | | 0.105 | | 0.069 | | | 0.093 | | 0.93 | | |
+| | | Loamy sand | | | | | 6.25(2.11) | | | | 29.11(2.447) | | | | 7.74(2.064) | | | | 0.009 | | 0.019 | | | 0.013 | | 0.92 | | |
+| TDR300 (S) | | | Silt loam | | | 63.9(2.776) | | | | | 17.22(2.306) | | | | | 23.6(2.16) | | | 0.163 | | 0.189 | | | 0.18 | | 0.26 | | |
+| | | Loamy sand | | | | 13.1(2.365) | | | | | 10.86(2.447) | | | | 11.1(2.145) | | | | 0.051 | | 0.029 | | | 0.023 | | 0.85 | | |
+| TDR300 (H) | | | Silt loam | | | 13.85(2.776) | | | | | 5.26(2.306) | | | | | 6.57(2.16) | | | 0.036 | | 0.067 | | | 0.058 | | 0.27 | | |
+| CS620 | | Loamy sand | | | | 96.71(2.776) | | | | | 4.57(2.306) | | | | | 7.62(2.16) | | | 0.179 | | 0.178 | | | 0.178 | | 0.48 | | |
+
+[a] HWC: High water content range; LWC: Low water content range. RMSE: Root mean squared error.
+
+| | | | | | | | | Table 4. Performance statistics of all sensors in experiment (cycle) II in both soils. | | | | | | | | | | | | | | | | | | | | | | | [a] | | | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | | | | | | | | | | t – test (t0.025, n-1) | | | | | | | | | | | | | | RMSE (m | | 3/m | 3) | | | | | | | | |
+| | | Sensor | | | | | | Soil | | | | | HWC | | | | LWC | | | | Pooled | | | | | | | HWC | | | LWC | | | Pooled | | | | R | 2 | | |
+| | | SM150 | | | | | Silt loam | | | | | 8.84(2.201) | | | | 2.66(12.71) | | | | | 9.12(2.16) | | | | | | | 0.078 | | | 0.053 | | | 0.074 | | | | 0.95 | | | |
+| | | | | | | Loamy sand | | | | | | 7.67(2.131) | | | | 5.15(4.303) | | | | | 8.86(2.101) | | | | | | | 0.064 | | | 0.056 | | | 0.063 | | | | 0.94 | | | |
+| | | 5TE | | | | | Silt loam | | | | | 5.91(2.179) | | | | 19.2(12.71) | | | | | 6.94(2.145) | | | | | | | 0.026 | | | 0.035 | | | 0.027 | | | | 0.94 | | | |
+| | | | | | | Loamy sand | | | | | | 10.1(2.101) | | | | 7.11(4.303) | | | | | 11.42(2.08) | | | | | | | 0.033 | | | 0.030 | | | 0.032 | | | | 0.94 | | | |
+| | | 10HS | | | | | Silt loam | | | | | 27.4(2.179) | | | | 14.9(12.71) | | | | | 29.95(2.145) | | | | | | | 0.095 | | | 0.086 | | | 0.094 | | | | 0.98 | | | |
+| | | | | | | Loamy sand | | | | | | 8.51(2.101) | | | | 4.82(4.303) | | | | | 8.36(2.08) | | | | | | | 0.063 | | | 0.025 | | | 0.059 | | | | 0.96 | | | |
+| | CS616 (V) | | | | | | Silt loam | | | | | 9.85(2.179) | | | | 17.3(12.71) | | | | | 10.75(2.145) | | | | | | | 0.110 | | | 0.080 | | | 0.106 | | | | 0.93 | | | |
+| | | | | | | Loamy sand | | | | | | 5.13(2.101) | | | | 2.58(4.303) | | | | | 5.02(2.08) | | | | | | | 0.016 | | | 0.003 | | | 0.015 | | | | 0.97 | | | |
+| | CS616 (H) | | | | | | Silt loam | | | | | 3.19(2.179) | | | | 2.38(12.71) | | | | | 3.25(2.145) | | | | | | | 0.018 | | | 0.004 | | | 0.017 | | | | 0.96 | | | |
+| | | | | | | Loamy sand | | | | | | 5.52(2.101) | | | | 6.8(4.303) | | | | | 6.54(2.08) | | | | | | | 0.015 | | | 0.021 | | | 0.016 | | | | 0.96 | | | |
+| | TDR300 (S) | | | | | | Silt loam | | | | | 41.9(2.179) | | | | 19.7(12.71) | | | | | 47.2(2.145) | | | | | | | 0.144 | | | 0.146 | | | 0.144 | | | | 0.96 | | | |
+| | | | | | | Loamy sand | | | | | | 10.2(2.131) | | | | | NA | | | | 10.2(2.131) | | | | | | | 0.041 | | | NA | | | 0.041 | | | | 0.95 | | | |
+| | TDR300 H) | | | | | | Silt loam | | | | | 5.17(2.179) | | | | 2.47(12.71) | | | | | 5.84(2.145) | | | | | | | 0.021 | | | 0.018 | | | 0.020 | | | | 0.96 | | | |
+| | | CS620 | | | | Loamy sand | | | | | | 6.88(2.179) | | | | 46.48(12.71) | | | | | 6.89(2.145) | | | | | | | 0.181 | | | 0.075 | | | 0.171 | | | | 0.99 | | | |
+
+[a] HWC: High water content range; LWC: Low water content range. RMSE: Root mean squared error (m 3/m 3).
+
+0.234 m 3/m 3 for CS616 (V) in the silt loam soil, while in the loamy sand, the pooled RMSE values ranged from 0.014 m 3/m 3 for CS616 (H) to 0.057 m 3/m 3 for 10HS. In the silt loam soil and high v range, the 5TE and TDR300 (High Clay) sensors had the lowest RMSE (0.026 m 3/m 3) while the highest RMSE (0.223 m 3/m 3) was observed for CS616 (V). In the same soil at low v range, the performance of the TDR300 (High Clay) sensor was the best with an RMSE of 0.061 m 3/m 3. Overall, the performance of 5TE was the best in silt loam soil while TDR300 (High Clay), CS616 (H), and 10HS were ranked as second, third, and fourth best overall. In the loamy sand, CS616 (H) had the best performance in both high and low v with a low pooled RMSE of 0.014 m 3/m 3. When comparing the performance of individual sensors between different v ranges in both soils, the performance of all the sensors was better in the high v range than in the low v range. When comparing the performance of TDR300 (Standard) and TDR300 (High Clay) in silt loam soil, the TDR300 (High Clay) performed better in silt loam soil under our experimental conditions, although the manufacturer suggests that High Clay mode would provide more accurate results for soils with high clay content (i.e., >27%). The Hastings silt loam soil that was used in the experiments had 17% clay content, indicating the importance of soil-specific calibration of sensors for accurate quantification of v.
+
+REPEATABILITY OF SENSOR PERFORMANCE One of the important advantages of conducting two experiments using the same procedures and sensors in the same environment is that the repeatability of sensor performance can be determined. One of the significant observations with all sensors was that all sensors responded to changes in soil moisture linearly, which indicate that the calibration equations measured in these experiments can be used to calibrate the sensors evaluated to increase their accuracy in same soils used in these experiments. However, the linearity or repeatability of some of the sensors showed variations between the soils and the repeatability also showed variations for the same sensor in the same soil between the experiments (comparing experiment I and II results in fig. 4). Repeatability was evaluated based on the distribution of the data around 1:1 line and the consistency of the direction of over- or underestimation between the experiments. For example, SM150 performed better in experiment II in silt loam soil with lower RMSE (fig. 4a) and had poor repeatability; however, it had good repeatability in loamy sand (fig. 4b). The repeatability for 5TE ranks one of the best among all sensors. In experiment I, the 10HS sensor overall overestimated in both soils, but it underestimated in both soils in experiment II with greater RMSE, indicating poor repeatability. The CS616 (V) and CS616 (H) had good repeatability in both soils. TDR300 had good repeatability in silt loam soil, but poor
+
+Table 5. Performance statistics of all sensors in both soils for pooled (pooled from experiment I and II) data. [a] Sensor Soil
+
+t-test t(0.025,n-1) RMSE (m 3/m 3) HWC LWC Pooled HWC LWC Pooled SM150 Silt loam 9.37(2.064) 6.22(2.228) 11.37(2.03) 0.151 0.139 0.147 Loamy sand 8.68(2.037) 10.8(2.262) 11.1(2.018) 0.051 0.046 0.050 5TE Silt loam 8.27(2.052) 8.26(2.228) 8.33(2.024) 0.026 0.066 0.041 Loamy sand 8.49(2.028) 17.3(2.262) 11.14(2.013) 0.025 0.027 0.025 10HS Silt loam 11.3(2.052) 3.97(2.228) 11.09(2.024) 0.076 0.070 0.074 Loamy sand 8.05(2.028) 8.73(2.262) 9.3(2.013) 0.062 0.037 0.057 CS616 (V) Silt loam 10.9(2.052) 5.74(2.228) 12.16(2.024) 0.223 0.262 0.234 Loamy sand 9.06(2.028) 2.19(2.262) 8.53(2.013) 0.034 0.033 0.034 CS616 (H) Silt loam 6.15(2.052) 4.25(2.228) 7.42(2.024) 0.078 0.062 0.074 Loamy sand 7.57(2.028) 20.7(2.262) 9.94(2.013) 0.012 0.020 0.014 TDR300 (S) Silt loam 45.0(2.11) 17.66(2.228) 31.6(2.048) 0.149 0.182 0.162 Loamy sand 9.53(2.069) 10.86(2.447) 11.77(2.042) 0.035 0.029 0.034 TDR300 (H) Silt loam 7.01(2.11) 4.92(2.228) 6.59(2.048) 0.026 0.061 0.043 CS620 Loamy sand 9.85(2.11) 4.84(2.228) 10.39(2.048) 0.181 0.164 0.175 [a] HWC: High water content range; LWC: Low water content range. RMSE: Root mean squared error.
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+1:1 line
+
+repeatability in loamy sand with High Clay Mode; while its repeatability was consistent with Standard Mode in loamy sand. The performance of CS620 was poor in both experiments in silt loam soil, but its repeatability was consistent. SOIL MOISTURE SENSOR PERFORMANCE IN RESPONSE TO NORMAL AND HIGH TEMPERATURE RANGES In silt loam soil, some sensors responded to high vs. normal temperature ranges differently by over- or underestimating the neutron probe-measured v in the same soil. Also, the response of the same sensor to high vs. normal temperature differed between the soils. For example, the 10HS sensor overestimated in silt loam soil, while it underestimated in loamy sand soil within the high temperature range (table 6). All other sensors underestimated v in the high temperature range in both soils, but the degree of underestimation differed substantially for the same sensor between the soils as well as between the sensors within the same soil. The RMSE between sensor-measured v vs. neutron probe measured v of the same sensor also differed substantially between the soils, indicating the impact of soil textural properties on sensor performance response to soil temperature change. For example, the RMSE values in silt
+
+Figure 4 (a through n). Linear regression between neutron probe- and sensor-measured volumetric soil-water content (v) in silt loam and loamy sand soils for all sensors for pooled data [combined experiments (cycles) I and II].
+
+1:1 line
+
+1:1 line
+
+1:1 line 1:1 line
+
+1:1 line
+
+1:1 line
+
+| Table 6. Error in soil moisture sensor performance under different | | | | | | | | | | | | | | The impact of high soil temperature range on sensor | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| temperature conditions | | | [a] for silt-loam and loamy sand soils. | | | | | | | | | | | performance also differed in the loamy sand soil. Unlike | |
+| | | | | Silt loam | | | | | | | | | | | |
+| | | | | | | | | | | RMSE | | [b] | | silt loam soil, the CS616 (H) had the least influence of soil | |
+| | | | | | Soil Temp. | | | | | | | | | | |
+| Sensor | | | | | Range | | | | | (m | 3/m | 3) | | temperature on its performance with a very small RMSE of | |
+| SM150 | | | | | | High | | | | | 0.177 | | | 0.006 m 3/m 3 (table 6). The order of the RMSE values in | |
+| | | | | | Normal | | | | | | 0.147 | | | terms of lowest to greatest impact of soil temperature on | |
+| 5TE | | | | | | High | | | | | 0.050 | | | sensor performance in loamy sand soil was: 5TE, TDR300 | |
+| | | | | | Normal | | | | | | 0.041 | | | | |
+| 10HS | | | | | | High | | | | | 0.036 | | | (Standard Mode), SM150, 10HS and CS616 (V). Overall, | |
+| | | | | | Normal | | | | | | 0.074 | | | in the silt loam soil, the difference in sensor-measured vs. | |
+| CS616 (Vertical Installation) | | | | | | High | | | | | 0.350 | | | neutron probe-measured v for all sensors under the high | |
+| | | | | | Normal | | | | | | 0.234 | | | | |
+| | | | | | | | | | | | | | | temperature range was lower | than under normal |
+| CS616 (Horizontal Installation) | | | | | | High | | | | | 0.136 | | | | |
+| | | | | | Normal | | | | | | 0.074 | | | temperatures conditions, which | indicated that the |
+| TDR300 (Standard Mode) | | | | | | High | | | | | 0.233 | | | temperature effect tends to increase the sensor-measured v | |
+| | | | | | Normal | | | | | | 0.162 | | | in the silt loam soil. As shown by Wraith and Or (1999), in | |
+| TDR300 (High Clay Mode) | | | | | | High | | | | | 0.107 | | | | |
+| | | | | | Normal | | | | | | 0.043 | | | the silt loam soil, the proportion of bound water vs. bulk | |
+| CS620 | | | | | | High | | | | | 0.238 | | | water is higher than that of loamy sand. Thus, when the | |
+| | | | | | Normal | | | | | | 0.175 | | | temperature was high in silt | loam soil, the dielectric |
+| | | | | | | | | | | | | | | constant of the bound water increases, while that of the | |
+| | | | Loamy sand | | | | | | | | | | | | |
+| | | | | | | | | | | | | | | bulk water decreases. Since there is a high proportion of | |
+| | | | | | Soil Temp. | | | | | | RMSE | | | | |
+| | Sensor | | | | | Range | | | | (m | 3/m | 3) | | bound water in the silt loam | soil, the combination of |
+| SM150 | | | | | | High | | | | | 0.026 | | | temperature effects can be dominated by the effect on | |
+| | | | | | Normal | | | | | | 0.050 | | | bound water. Therefore, the overall dielectric constant of | |
+| 5TE | | | | | | High | | | | | 0.017 | | | bulk soil increases, which leads to the overestimation of v | |
+| | | | | | Normal | | | | | | 0.025 | | | | |
+| 10HS | | | | | | High | | | | | 0.051 | | | by most sensors in silt loam soil. In loamy sand, however, | |
+| | | | | | Normal | | | | | | 0.057 | | | the proportion of bound water vs. bulk water is neither too | |
+| CS616 (Vertical Installation) | | | | | | High | | | | | 0.057 | | | low nor too high, causing a marginal temperature effect on | |
+| | | | | | Normal | | | | | | 0.034 | | | the dielectric constant of bulk soil in this soil type as | |
+| CS616 (Horizontal Installation) | | | | | | High | | | | | 0.006 | | | | |
+| | | | | | Normal | | | | | | 0.014 | | | observed in current research. | |
+| TDR300 (Standard Mode) | | | | | | High | | | | | 0.021 | | | The aforementioned results | support the findings of |
+| | | | | | Normal | | | | | | 0.034 | | | Wraith and Or (1999), who observed that the measured | |
+| [a] Normal soil temperature range (below 24°C) and high temperature | | | | | | | | | | | | | | bulk apparent dielectric constant (or permittivity) of soil | |
+| range during the heating period (above 24°C). | | | | | | | | | | | | | | (ϵb) increased substantially with increasing temperature for | |
+| [b] RMSE: root mean squared error between sensor-measured v and | | | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | | silt loam soil for all θv ranges. For another silt loam soil and | |
+| neutron probe-measured v (m | | | | 3/m 3). | | | | | | | | | | | |
+
+for an Oxisol, the measured ϵb increased with increas ing temperature at relatively low θv, but decreased with increasing temperature at higher θv. For a sandy loam soil, they observed that the measured ϵb decreased with increasing temperature for all θv ranges. They hypothesized that TDR-based ϵb measurements are determined by interplay between two competing phenomena: (i) the reduction in the dielectric constant of bulk water with increased temperature, and (ii) the increase in TDR-based ϵb measurements with increased temperature due to the release of bound water. Thus, TDR-measured ϵb is dependent on solid surface area and wetness. The increase in soil temperature can impose its effect on some of the sensors’ performance in silt loam soil, while the influence of temperature on the same sensor(s) in loamy sand may not be as pronounced, as was observed in our research for some of the sensors. In other words, interactions between soil textural and hydraulic properties with the proxies of v (e.g., dielectric constant) can cause variations between the soils, which can influence the performance of the same sensor in different soils. This effect can be due to the changing of the dielectric constant of bulk soil under different temperature conditions, and may not be due to the operation of the sensors being influenced by the temperature. Seyfried and Murdock (2001) investigated soil moisture sensor calibration in four different soils under
+
+loam soil for SM150, 5TE, 10HS, CS616 (V), CS616 (H), and TDR300 (S) were 0.177, 0.05, 0.036, 0.35, 0.136, and 0.233 m 3/m 3, respectively; while they were 0.026, 0.017, 0.051, 0.057, 0.006, and 0.021 m 3/m 3 in loamy sand for the same sensors, respectively (table 6). The largest RMSE (0.35 m 3/m 3) was observed with the CS616 vertical installation. This is attributed to the fact that with the vertical installation, the CS616 electrodes (rods) were in contact with a greater soil layer/soil area and, in turn, exposed to a greater area of increased soil temperature, thus creating a more pronounced impact of soil temperature on dielectric constant. For the same sensor with horizontal installation, the RMSE was only 0.136 m 3/m 3. Similarly, in loamy sand soil, the CS616 (V) had 9.5 times greater RMSE with vertical installation than horizontal installation (0.057 m 3/m 3 for vertical vs. 0.006 m 3/m 3 for horizontal). In general, the RMSE values for all sensors were smaller in loamy sand than in silt loam soil. The order of the RMSE values in terms of lowest to greatest impact of soil temperature on sensor performance (order from least sensitivity to greatest sensitivity) as compared to the normal temperature range in silt loam soil was: 5TE, TDR300 (High Clay Mode), CS616 (H), SM150, TDR300 (Standard Mode), CS620, and CS616 (V).
+
+Figure 5. Relationship between soil temperature and soil water content for each sensor in silt loam soil.
+
+varying v across a 40°C temperature range and observed that sensor calibration was significantly (P<0.05) different for each soil tested and that there was also a signifi cant temperature response for all soils. They also found that the effect of temperature varied with v and soil type. Both the soil type and temperature sensitivities they observed were probably due to the relatively high electrical conductivity (EC) of the soils tested. They concluded that the water content reflectometry-type sensors (a derivative of TDR) were highly sensitive to soil temperature and that the degree of sensitivity depends on the initial v of the soil. The sensors were also especially sensitive to the EC of the soil; thus, soil EC and temperature should be accounted for when using these sensors. RELATIONSHIP BETWEEN SOIL-WATER CONTENT AND SOIL TEMPERATURE DURING THE HEATING PERIOD To quantify the change in v response to soil temperature increase, regression analyses were conducted (fig. 5 for silt loam soil and fig. 6 for loamy sand) for each sensor during the heating period (temperatures above 24°C). Also, a unit
+
+Figure 6. Relationship between soil temperature and soil water content for each sensor in loamy sand soil.
+
+Table 7. Significance of slope and intercept at the 5% significance level and standard error of relationship between volumetric soil-water content (v) and soil temperature, and change in v (m 3/m 3) in response to per 1C increase in soil temperature for all sensors in silt loam and loamy sand soils. [a]
+
+| 5TE | Intercept | | | | 0.6296 | | | 39.9737113 | | 7.09451E-25 | * 0.1250 | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | Slope | | | 0.0170 | | | 7.348826682 | | 8.36645E-08 | * | | | |
+| 10HS | Intercept | | | | 2.5526 | | | 13.47806167 | | 3.06371E-13 | * -0.2491 | | | |
+| | | Slope | | | 0.0690 | | | -3.610713541 | | 0.001279022 | * | | | |
+| TDR300 (Standard Mode) | Intercept | | | | 10.2624 | | | 3.884914179 | | 0.01
