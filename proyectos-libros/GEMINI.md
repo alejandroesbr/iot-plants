@@ -1,0 +1,1 @@
+/home/alejandro/Documents/IoT-Plantas/proyectos-libros/CLAUDE.md

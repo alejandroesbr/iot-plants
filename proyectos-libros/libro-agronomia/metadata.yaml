@@ -86,6 +86,12 @@ header-includes:
     \usepackage{amsmath}
     \usepackage{booktabs}
     \usepackage{longtable}
+    \newfontfamily\dejavusans{DejaVu Sans}
+    \usepackage{newunicodechar}
+    \newunicodechar{✔}{{\dejavusans\symbol{"2714}}}
+    \newunicodechar{✘}{{\dejavusans\symbol{"2718}}}
+    \newunicodechar{≪}{\ensuremath{\ll}}
+    \newunicodechar{≫}{\ensuremath{\gg}}
     \addto\captionsspanish{\renewcommand{\tablename}{Tabla}}
     \allowdisplaybreaks
     \setlength{\emergencystretch}{3em}

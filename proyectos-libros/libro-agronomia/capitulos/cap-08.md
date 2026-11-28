@@ -122,7 +122,7 @@ donde $\theta$ corresponde a la tierra fina (< 2 mm) y $\theta_{\text{hor}}$ al 
 **Geometría del cilindro (IAEA, Ec. 2.6, p. 27).** Para limitar la compresión de la muestra:
 
 $$
-\frac{A_{pared}}{A_{núcleo}} = \frac{D_e^2 - D_i^2}{D_i^2} < 0{,}1
+\frac{A_{\text{pared}}}{A_{\text{núcleo}}} = \frac{D_e^2 - D_i^2}{D_i^2} < 0{,}1
 \tag{8.5}
 $$
 
@@ -364,7 +364,7 @@ Topp *et al.* informaron un error de estimación de 0,013 m³/m³ (IAEA, Tabla 4
 | Magnitud | $U$, $\theta$ directas | Neutrones lentos | Tiempo de viaje → $\varepsilon_a$ | Frecuencia → $\varepsilon_a$ | Tensión de un filtro RC (870 kHz) | $R_s$ del suelo | Tensión del agua (kPa) |
 | Exactitud documentada | Referencia | RMSE < 0,01 m³/m³ calibrada (IAEA, p. 76) | ±0,02 m³/m³ sin calibrar; error de estimación de Topp 0,013 | En tubo de acceso: RMSE 0,036–0,058 m³/m³ (IAEA, p. 76). En laboratorio, 5TM: RMSE 0,47–0,95 % (NAN) | RMSE 1,27–3,78 % calibrado (NAN); R² ≥ 0,89 (KUL) | RMSE 0,64–4,79 % calibrado (NAN); RMSE medio 5,38 % (ADLA, p. 14) | ±10 kPa entre 50 y 150 kPa (IAEA, p. 125) |
 | Volumen de medida | 60–100 cm³ por cilindro | 3 × 10⁴ cm³ (húmedo) a 28 × 10⁴ cm³ (seco) | ~320 cm³ (20 cm, 3 varillas) | 200–400 cm³; 90 % en 20 mm | [VERIFICAR EN FUENTE: volumen de medida del SEN0193] | No documentado | ~500 cm³ en suelo húmedo (IAEA, Tabla 1.4) |
-| Salinidad | No le afecta | Cl y B (Tabla 1.4) | Le afecta; corrección con $\sigma_a$ (IAEA, Tabla 4.1) | Le afecta (F5, p. 126; IAEA) | Frecuencia ≪ 100 MHz: sensibilidad esperable alta (criterio editorial; capítulo 11) | R² 0,13–0,63 con CE variable (ADLA) | Tamponada por el CaSO₄ (IAEA, p. 124) |
+| Salinidad | No le afecta | Cl y B (Tabla 1.4) | Le afecta; corrección con $\sigma_a$ (IAEA, Tabla 4.1) | Le afecta (F5, p. 126; IAEA) | Frecuencia $\ll$ 100 MHz: sensibilidad esperable alta (criterio editorial; capítulo 11) | R² 0,13–0,63 con CE variable (ADLA) | Tamponada por el CaSO₄ (IAEA, p. 124) |
 | Temperatura | No le afecta | — | Vía $\sigma_a$ en arcillas (IAEA, p. 60) | Vía conductividad eléctrica (IAEA, p. 7) | Capítulo 11 | Efecto irregular (ADLA, p. 16) | Le afecta (Tabla 1.4) |
 | Costo del sensor | Mano de obra y estufa | Alto; fuente radiactiva | Alto (IAEA, prólogo) | ThetaProbe 516,33 USD; SM100 89 USD; SMEC300 219 USD (ADLA); 5TM ~350 USD (NAN) | ~2 USD (NAN); sistema completo 16,23 € (KUL) | 2,11–3,89 USD (ADLA); ~1,50 USD (NAN) | — |
 | Uso recomendado | Calibración y auditoría | Balance hídrico, investigación | Investigación; referencia indirecta | Riego en finca, con calibración por suelo | Riego y docencia, con calibración individual | Solo indicación cualitativa y de corta duración | Programación de riego por tensión (IAEA; F5) |
@@ -608,7 +608,7 @@ El último cálculo invierte la Ec. (8.9) para la tensión de salida de la pági
 **A3.** Según IAEA, ¿qué frecuencia base debería tener un sensor capacitivo para reducir el efecto de la conductividad, y qué implica para el SEN0193?
 
 *Criterio de verificación:*
-- IAEA pide "≫ 100 MHz" y advierte que ni 250 MHz evitan el efecto (p. 75).
+- IAEA pide "$\gg$ 100 MHz" y advierte que ni 250 MHz evitan el efecto (p. 75).
 - El SEN0193 se excita a 870 kHz (NAN), más de 100 veces menos. Cabe esperar una alta sensibilidad a la CE y a la temperatura (capítulo 11).
 
 **A4.** ¿Por qué cuatro muestras de 60 cm³ alrededor de un tubo de acceso bastan para calibrar una sonda de neutrones y no un capacitivo?

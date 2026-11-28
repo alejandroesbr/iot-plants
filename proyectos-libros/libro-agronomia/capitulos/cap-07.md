@@ -427,7 +427,6 @@ El contenedor hipotético es cilíndrico, de 20 cm de alto y 10 L de sustrato.
 **Discrepancia entre métodos.** La curva evaporativa sobrestima la CC del porómetro en 4,0 puntos para la fuente X, 16,8 para Y y 7,9 para Z. Por eso se usa solo la **diferencia** entre alturas, aplicada sobre el valor del porómetro (criterio editorial).
 
 **Paso B2 — Agua disponible del contenedor.** Con CC(20 cm) = 0,399 y $\theta$(100 hPa) = 0,2696 (ALT18, Tabla 4):
-
 $$V_{disp} = (0{,}399 - 0{,}2696) \times 10 = \mathbf{1{,}29\ L}$$
 
 Con un consumo hipotético de 0,45 L/día, el intervalo es de unos 2,9 días. Si se hubiera usado la CC del porómetro sin corregir (49,0 %), se habrían supuesto 2,20 L: un 70 % más de agua disponible de la que realmente hay.
